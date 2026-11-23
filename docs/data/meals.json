@@ -1,9 +1,9 @@
 {
- "updated": "2026-11-19T12:54+02:00",
+ "updated": "2026-11-23T13:27+02:00",
  "meals": [
   {
-   "title": "Boerewors Braai with Pap and Tomato Smoor",
-   "why": "Traditional boerewors is R99.99/kg (R89.99 with a Checkers loyalty card), and the 10kg maize meal at R84.99 makes pap for many meals.",
+   "title": "Braai Boerewors with Pap and Tomato Relish",
+   "why": "Checkers boerewors is R99.99/kg and a 10kg bag of maize meal makes pap for pennies, so a full braai dinner costs very little.",
    "time_minutes": 45,
    "uses": [
     {
@@ -25,22 +25,24 @@
    "also_need": [
     "onion",
     "garlic",
-    "chilli (optional)",
+    "chilli flakes",
     "cooking oil",
     "salt",
-    "pinch of sugar"
+    "pepper",
+    "sugar"
    ],
    "method": [
-    "Light the fire and braai the boerewors over medium coals for 15-20 minutes, turning occasionally.",
-    "Soften sliced onion and garlic in oil in a pot. Add the chopped tomatoes, chilli, salt and a pinch of sugar, and simmer for 15 minutes until thick.",
-    "Boil 4 cups of water with salt. Stir in about 2 cups of maize meal, cover and steam on low for 20 minutes, stirring once or twice, until crumbly.",
-    "Serve the wors with pap and the tomato smoor."
+    "Light the fire and let the coals burn down to medium heat.",
+    "Fry chopped onion and garlic in oil, add the chopped tomatoes, chilli, a pinch of sugar and salt, and simmer 15 minutes into a relish.",
+    "Braai the boerewors for 15-20 minutes, turning occasionally, until cooked through.",
+    "Bring water and salt to the boil, stir in maize meal, cover and cook on low for 20 minutes, stirring now and then, until crumbly.",
+    "Serve the wors on the pap with the tomato relish."
    ]
   },
   {
-   "title": "Roast Butternut Soup with Paprika Cream",
-   "why": "Butternut is only R14.99/kg, so a big pot of soup costs very little, and it's the vegetarian meal of the week.",
-   "time_minutes": 50,
+   "title": "Butternut, Sweetcorn and Cheddar Rice Bake (Vegetarian)",
+   "why": "Butternut is only R14.99/kg and Tastic rice and cheddar stretch it into a filling meat-free bake.",
+   "time_minutes": 55,
    "uses": [
     {
      "item": "Butternut",
@@ -48,79 +50,41 @@
      "price": 14.99
     },
     {
-     "item": "Nestle Dessert & Cooking Cream 290g",
+     "item": "Tastic Rice 2kg",
      "store": "pnp",
-     "price": 44.99
+     "price": 31.99
     },
     {
-     "item": "Robertsons Paprika Spice Refill 55g",
+     "item": "PnP Cheddar Cheese 700g",
      "store": "pnp",
-     "price": 12.5
+     "price": 119.99
     },
     {
-     "item": "PnP Panini 4 Pack",
+     "item": "PnP Sweetcorn 4 Pack",
      "store": "pnp",
-     "price": 15.0
+     "price": 24.5
     }
    ],
    "also_need": [
     "onion",
     "garlic",
-    "vegetable stock cube",
     "olive oil",
-    "salt and pepper"
+    "vegetable stock cube",
+    "salt",
+    "pepper"
    ],
    "method": [
-    "Peel and cube about 1kg of butternut. Toss with oil, salt and half the paprika, then roast at 200°C for 25 minutes.",
-    "Soften chopped onion and garlic in a pot, then add the roasted butternut and 750ml of stock. Simmer for 10 minutes.",
-    "Blend until smooth. Stir in most of the cream and season to taste.",
-    "Warm the paninis in the oven. Serve the soup with a swirl of cream and a sprinkle of paprika, with the paninis for dipping."
+    "Heat the oven to 200°C. Cube the butternut, toss in oil, salt and pepper, and roast 25 minutes.",
+    "Cook 1 cup of rice in stock-flavoured water until just tender, about 15 minutes.",
+    "Fry the onion and garlic, then mix with the rice, roasted butternut and sweetcorn kernels in an ovenproof dish.",
+    "Top with plenty of grated cheddar.",
+    "Bake 15 minutes at 200°C until golden and bubbling."
    ]
   },
   {
-   "title": "Creamy Paprika Chicken Livers on Toast",
-   "why": "A 500g pack of chicken livers is only R21.50, so this feeds the family for next to nothing and is on the table in about 20 minutes once thawed.",
-   "time_minutes": 20,
-   "uses": [
-    {
-     "item": "No Name Frozen Chicken Liver 500g",
-     "store": "pnp",
-     "price": 21.5
-    },
-    {
-     "item": "Robertsons Paprika Spice Refill 55g",
-     "store": "pnp",
-     "price": 12.5
-    },
-    {
-     "item": "PnP Double Cream Plain Yoghurt 1kg",
-     "store": "pnp",
-     "price": 37.99
-    },
-    {
-     "item": "Blue Ribbon White Toaster Bread 700g",
-     "store": "pnp",
-     "price": 20.99
-    }
-   ],
-   "also_need": [
-    "onion",
-    "garlic",
-    "cooking oil",
-    "salt and pepper",
-    "lemon juice (optional)"
-   ],
-   "method": [
-    "Thaw the livers in the fridge in the morning, then drain and pat dry.",
-    "Fry sliced onion and garlic in oil until golden. Add the livers and cook over high heat for 6-8 minutes until just cooked through.",
-    "Stir in the paprika, salt and pepper. Turn the heat to low and stir in 3-4 tablespoons of yoghurt, with a squeeze of lemon if you like.",
-    "Toast the bread and spoon the livers over."
-   ]
-  },
-  {
-   "title": "Classic Cottage Pie",
-   "why": "Lean beef mince is R109.99/kg (R99.99 with a Checkers loyalty card), and the 2kg of potatoes and 2L of milk make a cheap, filling oven bake.",
-   "time_minutes": 80,
+   "title": "Quick Mince and Tomato Macaroni",
+   "why": "Lean mince, cheap macaroni (R12.99) and tinned tomatoes make a one-pot dinner on the table in 25 minutes.",
+   "time_minutes": 25,
    "uses": [
     {
      "item": "Lean Beef Mince",
@@ -128,54 +92,80 @@
      "price": 109.99
     },
     {
+     "item": "No Name Macaroni Pasta 500g",
+     "store": "pnp",
+     "price": 12.99
+    },
+    {
      "item": "Canned Chopped Tomatoes",
      "store": "checkers",
      "price": 14.99
-    },
-    {
-     "item": "PnP All Purpose Potatoes 2kg",
-     "store": "pnp",
-     "price": 35.0
-    },
-    {
-     "item": "Clover Full Cream Fresh Milk 2L",
-     "store": "checkers",
-     "price": 32.99
-    },
-    {
-     "item": "Rama 70% Fat Spread Original 500g",
-     "store": "pnp",
-     "price": 27.5
     }
    ],
    "also_need": [
     "onion",
-    "carrots",
     "garlic",
-    "beef stock cube",
-    "salt and pepper",
-    "mixed herbs"
+    "mixed herbs",
+    "salt",
+    "pepper",
+    "cooking oil"
    ],
    "method": [
-    "Peel and boil about 1kg of potatoes until soft. Mash with Rama, a splash of milk, salt and pepper.",
-    "Brown 500g of mince with onion, garlic and grated carrot in a large pan.",
-    "Add the chopped tomatoes, a stock cube, herbs and a little water. Simmer for 20 minutes until thick.",
-    "Spoon the mince into an ovenproof dish and top with the mash, then rough up the surface with a fork.",
-    "Bake at 190°C for 25-30 minutes until golden."
+    "Boil the macaroni in salted water for about 10 minutes, then drain.",
+    "Meanwhile brown the mince with chopped onion and garlic in a large pan.",
+    "Add the chopped tomatoes, herbs, salt and pepper, and simmer 10 minutes.",
+    "Stir in the macaroni and serve."
    ]
   },
   {
-   "title": "Paprika Chicken and Butternut Traybake",
-   "why": "The 2kg frozen braai pack is R94.99 and roasts well alongside cheap butternut, with a single tray and little washing up.",
-   "time_minutes": 65,
+   "title": "Paprika Chicken and Potato Oven Traybake",
+   "why": "The 2kg frozen braai pack at R72 is a bargain, and 2kg of potatoes at R30 turns it into a one-tray meal that also gives leftovers.",
+   "time_minutes": 80,
    "uses": [
     {
      "item": "No Name Frozen Chicken Braai Pack 2kg",
      "store": "pnp",
-     "price": 94.99
+     "price": 72.0
     },
     {
-     "item": "Butternut",
+     "item": "PnP All Purpose Potatoes 2kg",
+     "store": "pnp",
+     "price": 30.0
+    },
+    {
+     "item": "Robertsons Paprika Spice Refill 55g",
+     "store": "pnp",
+     "price": 12.5
+    }
+   ],
+   "also_need": [
+    "olive oil",
+    "garlic",
+    "lemon",
+    "salt",
+    "pepper",
+    "defrosted chicken (thaw overnight in the fridge)"
+   ],
+   "method": [
+    "Thaw the chicken overnight and heat the oven to 200°C.",
+    "Toss the chicken pieces with oil, paprika, crushed garlic, salt and pepper.",
+    "Cut the potatoes into wedges and spread them in a large roasting tray with the chicken on top.",
+    "Roast 60-70 minutes, turning once, until the chicken is cooked through and the potatoes are golden.",
+    "Squeeze lemon over the tray and serve."
+   ]
+  },
+  {
+   "title": "Slow-Cooked Pork in Tomato and Paprika with Rice",
+   "why": "The PnP Pork Pack is R64.99, and slow cooking turns the cheaper cuts tender; tinned tomatoes and Tastic rice keep it cheap.",
+   "time_minutes": 150,
+   "uses": [
+    {
+     "item": "PnP Pork Pack",
+     "store": "pnp",
+     "price": 64.99
+    },
+    {
+     "item": "Canned Chopped Tomatoes",
      "store": "checkers",
      "price": 14.99
     },
@@ -185,63 +175,68 @@
      "price": 12.5
     },
     {
-     "item": "Knorr Aromat Original All Purpose Seasoning Spice Trio Refill 200g",
+     "item": "Tastic Rice 2kg",
      "store": "pnp",
-     "price": 22.0
-    }
-   ],
-   "also_need": [
-    "olive oil",
-    "garlic",
-    "lemon",
-    "red onion"
-   ],
-   "method": [
-    "Thaw the chicken fully in the fridge, then pat dry. Heat the oven to 200°C.",
-    "Rub the chicken with oil, paprika, Aromat, crushed garlic and lemon juice.",
-    "Cut butternut into wedges and quarter the red onion. Spread everything on a large baking tray.",
-    "Roast for 45-50 minutes, turning once, until the chicken is golden and cooked through.",
-    "Serve with a green salad or steamed veg."
-   ]
-  },
-  {
-   "title": "Bacon, Potato and Gouda Frittata",
-   "why": "Eggs are only R64.99 for 18, and one 200g pack of bacon plus a few potatoes turns them into a meal for the whole family.",
-   "time_minutes": 35,
-   "uses": [
-    {
-     "item": "Nulaid Large Eggs",
-     "store": "checkers",
-     "price": 64.99
-    },
-    {
-     "item": "PnP Back Bacon 200g",
-     "store": "pnp",
-     "price": 33.0
-    },
-    {
-     "item": "PnP All Purpose Potatoes 2kg",
-     "store": "pnp",
-     "price": 35.0
-    },
-    {
-     "item": "Parmalat Sliced Processed Gouda Cheese 400g",
-     "store": "pnp",
-     "price": 69.99
+     "price": 31.99
     }
    ],
    "also_need": [
     "onion",
+    "garlic",
     "cooking oil",
-    "salt and pepper",
-    "fresh parsley (optional)"
+    "stock cube",
+    "salt",
+    "pepper"
    ],
    "method": [
-    "Dice 2-3 potatoes and boil or microwave for 8 minutes until just tender. Drain well.",
-    "Fry chopped bacon and onion in an ovenproof pan, then add the potatoes and brown lightly.",
-    "Whisk 8 eggs with salt and pepper and pour over the pan. Tear in Gouda slices.",
-    "Cook on low for 5 minutes until the edges set, then finish under a hot grill for 5 minutes until puffed and golden.",
-    "Slice and serve with a tomato and cucumber salad."
+    "Season the pork with salt, pepper and paprika, then brown it in a heavy pot with oil.",
+    "Add chopped onion and garlic and fry for 3 minutes.",
+    "Add the chopped tomatoes, a splash of water and the crumbled stock cube.",
+    "Cover and cook at 160°C in the oven (or on very low heat) for 2 hours until the pork is tender.",
+    "Boil the rice and serve the pork and sauce over it."
+   ]
+  },
+  {
+   "title": "Creamy Paprika Chicken Livers on Rice",
+   "why": "Chicken livers are only R21.50 for 500g, making this one of the cheapest protein dinners on special this week.",
+   "time_minutes": 25,
+   "uses": [
+    {
+     "item": "No Name Frozen Chicken Liver 500g",
+     "store": "pnp",
+     "price": 21.5
+    },
+    {
+     "item": "Knorr Cream Of Mushroom Soup 45g",
+     "store": "pnp",
+     "price": 6.99
+    },
+    {
+     "item": "Robertsons Paprika Spice Refill 55g",
+     "store": "pnp",
+     "price": 12.5
+    },
+    {
+     "item": "Tastic Rice 2kg",
+     "store": "pnp",
+     "price": 31.99
+    }
+   ],
+   "also_need": [
+    "onion",
+    "garlic",
+    "chilli flakes (optional)",
+    "cooking oil",
+    "salt",
+    "pepper",
+    "water"
+   ],
+   "method": [
+    "Thaw the livers, pat dry and cook the rice.",
+    "Fry chopped onion and garlic in oil until soft, then add the livers and paprika and cook about 8 minutes until browned.",
+    "Mix the mushroom soup powder with 1 cup of cold water, pour into the pan and stir.",
+    "Simmer 5 minutes until thick and creamy, then season to taste.",
+    "Serve over the rice."
    ]
   }
  ]
