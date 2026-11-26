@@ -1,9 +1,9 @@
 {
- "updated": "2026-11-23T13:27+02:00",
+ "updated": "2026-11-26T13:41+02:00",
  "meals": [
   {
    "title": "Braai Boerewors with Pap and Tomato Relish",
-   "why": "Checkers boerewors is R99.99/kg and a 10kg bag of maize meal makes pap for pennies, so a full braai dinner costs very little.",
+   "why": "Boerewors is on special at Checkers (R89.99/kg with loyalty card) and a 10kg bag of maize meal makes pap very cheap per serving.",
    "time_minutes": 45,
    "uses": [
     {
@@ -25,24 +25,21 @@
    "also_need": [
     "onion",
     "garlic",
-    "chilli flakes",
-    "cooking oil",
+    "fresh or dried chilli",
     "salt",
-    "pepper",
-    "sugar"
+    "braai fuel"
    ],
    "method": [
-    "Light the fire and let the coals burn down to medium heat.",
-    "Fry chopped onion and garlic in oil, add the chopped tomatoes, chilli, a pinch of sugar and salt, and simmer 15 minutes into a relish.",
-    "Braai the boerewors for 15-20 minutes, turning occasionally, until cooked through.",
-    "Bring water and salt to the boil, stir in maize meal, cover and cook on low for 20 minutes, stirring now and then, until crumbly.",
-    "Serve the wors on the pap with the tomato relish."
+    "Fry chopped onion, garlic and chilli in a pot until soft, then add the chopped tomatoes and simmer 15 minutes until thick. Season with salt.",
+    "Bring water and salt to the boil, stir in maize meal to make stywe pap, and cover on low heat for 25 to 30 minutes.",
+    "Braai the boerewors over medium coals for 15 to 20 minutes, turning occasionally.",
+    "Serve the wors with pap and the tomato relish."
    ]
   },
   {
-   "title": "Butternut, Sweetcorn and Cheddar Rice Bake (Vegetarian)",
-   "why": "Butternut is only R14.99/kg and Tastic rice and cheddar stretch it into a filling meat-free bake.",
-   "time_minutes": 55,
+   "title": "Butternut Curry with Rice and Yoghurt",
+   "why": "Butternut is only R14.99/kg, so this vegetarian curry is very cheap and filling.",
+   "time_minutes": 40,
    "uses": [
     {
      "item": "Butternut",
@@ -55,77 +52,84 @@
      "price": 31.99
     },
     {
-     "item": "PnP Cheddar Cheese 700g",
+     "item": "PnP Double Cream Plain Yoghurt 1kg",
      "store": "pnp",
-     "price": 119.99
+     "price": 42.99
+    },
+    {
+     "item": "D'Lite Cooking Oil 2l",
+     "store": "pnp",
+     "price": 79.99
+    }
+   ],
+   "also_need": [
+    "onion",
+    "garlic",
+    "curry powder",
+    "salt",
+    "fresh coriander (optional)"
+   ],
+   "method": [
+    "Peel the butternut and cut into 2cm cubes.",
+    "Fry onion and garlic in oil, add curry powder and cook for 1 minute until fragrant.",
+    "Add the butternut and a cup of water. Cover and simmer for 20 to 25 minutes until soft, mashing a few pieces to thicken the sauce.",
+    "Cook the rice according to the packet.",
+    "Serve the curry over rice with a dollop of yoghurt and some coriander."
+   ]
+  },
+  {
+   "title": "Bacon and Sweetcorn Egg Fried Rice",
+   "why": "A small amount of bacon goes a long way when stretched with eggs, rice and sweetcorn, and it is on the table in 25 minutes.",
+   "time_minutes": 25,
+   "uses": [
+    {
+     "item": "Tastic Rice 2kg",
+     "store": "pnp",
+     "price": 31.99
+    },
+    {
+     "item": "PnP Back Bacon 200g",
+     "store": "pnp",
+     "price": 33.0
     },
     {
      "item": "PnP Sweetcorn 4 Pack",
      "store": "pnp",
      "price": 24.5
+    },
+    {
+     "item": "PnP Large Eggs 6 Pack",
+     "store": "pnp",
+     "price": 22.99
+    },
+    {
+     "item": "D'Lite Cooking Oil 2l",
+     "store": "pnp",
+     "price": 79.99
     }
    ],
    "also_need": [
-    "onion",
+    "soy sauce",
     "garlic",
-    "olive oil",
-    "vegetable stock cube",
-    "salt",
-    "pepper"
+    "spring onions or an onion"
    ],
    "method": [
-    "Heat the oven to 200°C. Cube the butternut, toss in oil, salt and pepper, and roast 25 minutes.",
-    "Cook 1 cup of rice in stock-flavoured water until just tender, about 15 minutes.",
-    "Fry the onion and garlic, then mix with the rice, roasted butternut and sweetcorn kernels in an ovenproof dish.",
-    "Top with plenty of grated cheddar.",
-    "Bake 15 minutes at 200°C until golden and bubbling."
+    "Cook the rice, spread it on a tray and let it steam-dry for a few minutes.",
+    "Chop the bacon and fry in a little oil until crisp. Add garlic and spring onion.",
+    "Push everything aside, scramble the eggs in the pan, then mix through.",
+    "Add the drained sweetcorn and rice, and stir-fry on high heat for 3 to 4 minutes with soy sauce.",
+    "Serve hot."
    ]
   },
   {
-   "title": "Quick Mince and Tomato Macaroni",
-   "why": "Lean mince, cheap macaroni (R12.99) and tinned tomatoes make a one-pot dinner on the table in 25 minutes.",
-   "time_minutes": 25,
+   "title": "Slow-Braised Chuck Steak with Potatoes",
+   "why": "Bone-in chuck is a cheap cut that turns tender with long, slow cooking, and the potatoes and tinned tomatoes make a rich gravy.",
+   "time_minutes": 180,
    "uses": [
     {
-     "item": "Lean Beef Mince",
-     "store": "checkers",
-     "price": 109.99
-    },
-    {
-     "item": "No Name Macaroni Pasta 500g",
+     "item": "PnP Bone-in Chuck Steak",
      "store": "pnp",
-     "price": 12.99
-    },
-    {
-     "item": "Canned Chopped Tomatoes",
-     "store": "checkers",
-     "price": 14.99
-    }
-   ],
-   "also_need": [
-    "onion",
-    "garlic",
-    "mixed herbs",
-    "salt",
-    "pepper",
-    "cooking oil"
-   ],
-   "method": [
-    "Boil the macaroni in salted water for about 10 minutes, then drain.",
-    "Meanwhile brown the mince with chopped onion and garlic in a large pan.",
-    "Add the chopped tomatoes, herbs, salt and pepper, and simmer 10 minutes.",
-    "Stir in the macaroni and serve."
-   ]
-  },
-  {
-   "title": "Paprika Chicken and Potato Oven Traybake",
-   "why": "The 2kg frozen braai pack at R72 is a bargain, and 2kg of potatoes at R30 turns it into a one-tray meal that also gives leftovers.",
-   "time_minutes": 80,
-   "uses": [
-    {
-     "item": "No Name Frozen Chicken Braai Pack 2kg",
-     "store": "pnp",
-     "price": 72.0
+     "price": 99.99
     },
     {
      "item": "PnP All Purpose Potatoes 2kg",
@@ -133,39 +137,99 @@
      "price": 30.0
     },
     {
-     "item": "Robertsons Paprika Spice Refill 55g",
+     "item": "Canned Chopped Tomatoes",
+     "store": "checkers",
+     "price": 14.99
+    },
+    {
+     "item": "D'Lite Cooking Oil 2l",
      "store": "pnp",
-     "price": 12.5
+     "price": 79.99
     }
    ],
    "also_need": [
-    "olive oil",
+    "onion",
+    "carrots",
     "garlic",
-    "lemon",
-    "salt",
-    "pepper",
-    "defrosted chicken (thaw overnight in the fridge)"
+    "beef stock cube",
+    "bay leaf",
+    "salt and pepper"
    ],
    "method": [
-    "Thaw the chicken overnight and heat the oven to 200°C.",
-    "Toss the chicken pieces with oil, paprika, crushed garlic, salt and pepper.",
-    "Cut the potatoes into wedges and spread them in a large roasting tray with the chicken on top.",
-    "Roast 60-70 minutes, turning once, until the chicken is cooked through and the potatoes are golden.",
-    "Squeeze lemon over the tray and serve."
+    "Heat the oven to 160°C. Season the chuck and brown it in oil in an ovenproof pot.",
+    "Add onion, garlic and carrots and fry for 3 minutes, then add the chopped tomatoes, stock, bay leaf and a cup of water.",
+    "Cover and cook in the oven for 1.5 hours.",
+    "Add the halved potatoes and cook for another 1 to 1.5 hours until the meat falls off the bone.",
+    "Rest for 10 minutes and serve straight from the pot."
    ]
   },
   {
-   "title": "Slow-Cooked Pork in Tomato and Paprika with Rice",
-   "why": "The PnP Pork Pack is R64.99, and slow cooking turns the cheaper cuts tender; tinned tomatoes and Tastic rice keep it cheap.",
-   "time_minutes": 150,
+   "title": "Cape Bobotie with Rice",
+   "why": "Mince is on special at Checkers (R99.99/kg with loyalty card), and bobotie is a Cape Malay classic that uses bread, milk and eggs to feed a crowd.",
+   "time_minutes": 70,
    "uses": [
     {
-     "item": "PnP Pork Pack",
+     "item": "Lean Beef Mince",
+     "store": "checkers",
+     "price": 109.99
+    },
+    {
+     "item": "Blue Ribbon White Toaster Bread 700g",
      "store": "pnp",
+     "price": 20.99
+    },
+    {
+     "item": "Clover Full Cream Fresh Milk",
+     "store": "checkers",
+     "price": 32.99
+    },
+    {
+     "item": "Nulaid Large Eggs",
+     "store": "checkers",
      "price": 64.99
     },
     {
-     "item": "Canned Chopped Tomatoes",
+     "item": "Tastic Rice 2kg",
+     "store": "pnp",
+     "price": 31.99
+    },
+    {
+     "item": "D'Lite Cooking Oil 2l",
+     "store": "pnp",
+     "price": 79.99
+    }
+   ],
+   "also_need": [
+    "onion",
+    "garlic",
+    "medium curry powder",
+    "turmeric",
+    "chutney",
+    "raisins",
+    "bay leaves",
+    "salt"
+   ],
+   "method": [
+    "Heat the oven to 180°C. Soak 2 slices of bread in about 1 cup of milk, then squeeze out and keep the milk.",
+    "Fry onion and garlic in oil, add the mince, curry powder, turmeric and salt, and brown well. Stir in the soaked bread, chutney and raisins.",
+    "Press the mixture into a baking dish and tuck in a few bay leaves.",
+    "Beat 2 eggs with the leftover milk and pour over the top.",
+    "Bake for 35 to 40 minutes until the topping is set and golden.",
+    "Serve with rice cooked with a pinch of turmeric."
+   ]
+  },
+  {
+   "title": "Paprika Chicken and Butternut Traybake",
+   "why": "A 2kg frozen braai pack plus cheap butternut makes one tray feed the household with leftovers for lunch.",
+   "time_minutes": 65,
+   "uses": [
+    {
+     "item": "No Name Frozen Chicken Braai Pack 2kg",
+     "store": "pnp",
+     "price": 94.99
+    },
+    {
+     "item": "Butternut",
      "store": "checkers",
      "price": 14.99
     },
@@ -175,68 +239,23 @@
      "price": 12.5
     },
     {
-     "item": "Tastic Rice 2kg",
+     "item": "D'Lite Cooking Oil 2l",
      "store": "pnp",
-     "price": 31.99
+     "price": 79.99
     }
    ],
    "also_need": [
-    "onion",
     "garlic",
-    "cooking oil",
-    "stock cube",
-    "salt",
-    "pepper"
+    "salt and pepper",
+    "lemon (optional)"
    ],
    "method": [
-    "Season the pork with salt, pepper and paprika, then brown it in a heavy pot with oil.",
-    "Add chopped onion and garlic and fry for 3 minutes.",
-    "Add the chopped tomatoes, a splash of water and the crumbled stock cube.",
-    "Cover and cook at 160°C in the oven (or on very low heat) for 2 hours until the pork is tender.",
-    "Boil the rice and serve the pork and sauce over it."
-   ]
-  },
-  {
-   "title": "Creamy Paprika Chicken Livers on Rice",
-   "why": "Chicken livers are only R21.50 for 500g, making this one of the cheapest protein dinners on special this week.",
-   "time_minutes": 25,
-   "uses": [
-    {
-     "item": "No Name Frozen Chicken Liver 500g",
-     "store": "pnp",
-     "price": 21.5
-    },
-    {
-     "item": "Knorr Cream Of Mushroom Soup 45g",
-     "store": "pnp",
-     "price": 6.99
-    },
-    {
-     "item": "Robertsons Paprika Spice Refill 55g",
-     "store": "pnp",
-     "price": 12.5
-    },
-    {
-     "item": "Tastic Rice 2kg",
-     "store": "pnp",
-     "price": 31.99
-    }
-   ],
-   "also_need": [
-    "onion",
-    "garlic",
-    "chilli flakes (optional)",
-    "cooking oil",
-    "salt",
-    "pepper",
-    "water"
-   ],
-   "method": [
-    "Thaw the livers, pat dry and cook the rice.",
-    "Fry chopped onion and garlic in oil until soft, then add the livers and paprika and cook about 8 minutes until browned.",
-    "Mix the mushroom soup powder with 1 cup of cold water, pour into the pan and stir.",
-    "Simmer 5 minutes until thick and creamy, then season to taste.",
-    "Serve over the rice."
+    "Thaw the chicken fully (overnight in the fridge) and heat the oven to 200°C.",
+    "Rub the chicken with oil, paprika, garlic, salt and pepper.",
+    "Peel and cube the butternut and spread it on a large tray. Toss in oil and a little paprika.",
+    "Place the chicken on top, skin side up.",
+    "Roast for 45 to 55 minutes until the chicken is cooked through and golden.",
+    "Squeeze over lemon if you like and serve from the tray."
    ]
   }
  ]
