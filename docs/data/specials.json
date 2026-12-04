@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T14:31+02:00",
+ "updated": "2026-12-04T05:44+02:00",
  "sources": {
   "checkers": {
    "name": "Checkers / Shoprite",
@@ -27,11 +27,11 @@
     {
      "url": "https://www.pnp.co.za/c/pnpbase?query=:relevance:allCategories:pnpbase:isOnPromotion:On%20Promotion",
      "ok": true,
-     "deals": 47
+     "deals": 49
     }
    ],
    "status": "ok",
-   "count": 47
+   "count": 49
   },
   "woolworths": {
    "name": "Woolworths",
@@ -153,7 +153,7 @@
   },
   {
    "store": "pnp",
-   "name": "PnP UHT Full Cream Milk 6 x 1L",
+   "name": "PnP UHT Full Cream Milk",
    "size": "6 x 1L",
    "category": "dairy & eggs",
    "price": 97.99,
@@ -165,11 +165,11 @@
   },
   {
    "store": "pnp",
-   "name": "All Gold Tomato Sauce 700ml",
-   "size": "700ml",
-   "category": "pantry",
-   "price": 34.99,
-   "was_price": 41.99,
+   "name": "Brookes Oros",
+   "size": "2L",
+   "category": "drinks",
+   "price": 36.99,
+   "was_price": 45.99,
    "loyalty_price": null,
    "promo_text": null,
    "multi_buy": null,
@@ -177,14 +177,32 @@
   },
   {
    "store": "pnp",
-   "name": "Brookes Oros 2L",
-   "size": "2L",
-   "category": "drinks",
-   "price": 36.99,
-   "was_price": 45.99,
+   "name": "Koo Baked Beans In Tomato Sauce",
+   "size": "400g",
+   "category": "pantry",
+   "price": 16.99,
+   "was_price": null,
    "loyalty_price": null,
-   "promo_text": "Save R9",
-   "multi_buy": null,
+   "promo_text": "3 For R40.00",
+   "multi_buy": {
+    "qty": 3,
+    "total": 40
+   },
+   "valid_until": null
+  },
+  {
+   "store": "pnp",
+   "name": "No Name Live Well Shredded Tuna in Salt Water",
+   "size": "170g",
+   "category": "meat & fish",
+   "price": 21.99,
+   "was_price": null,
+   "loyalty_price": null,
+   "promo_text": "2 For R36.00",
+   "multi_buy": {
+    "qty": 2,
+    "total": 36
+   },
    "valid_until": null
   },
   {
@@ -201,26 +219,38 @@
   },
   {
    "store": "pnp",
-   "name": "No Name Live Well Shredded Tuna in Salt Water 170g",
-   "size": "170g",
-   "category": "pantry",
-   "price": 18.0,
-   "was_price": 21.99,
+   "name": "Simba NikNaks Cheese Flavoured Maize Snack",
+   "size": "135g",
+   "category": "snacks & sweets",
+   "price": 15.99,
+   "was_price": null,
    "loyalty_price": null,
-   "promo_text": "2 For R36.00",
+   "promo_text": "2 For R22.00",
    "multi_buy": {
     "qty": 2,
-    "total": 36
+    "total": 22
    },
    "valid_until": null
   },
   {
    "store": "pnp",
-   "name": "Oreo Original Biscuits 128g",
+   "name": "Kellogg's Corn Flakes",
+   "size": "750g",
+   "category": "pantry",
+   "price": 49.99,
+   "was_price": 74.99,
+   "loyalty_price": null,
+   "promo_text": null,
+   "multi_buy": null,
+   "valid_until": null
+  },
+  {
+   "store": "pnp",
+   "name": "Oreo Original Biscuits",
    "size": "128g",
    "category": "snacks & sweets",
-   "price": 15.0,
-   "was_price": 19.99,
+   "price": 19.99,
+   "was_price": null,
    "loyalty_price": null,
    "promo_text": "2 For R30.00",
    "multi_buy": {
@@ -231,17 +261,14 @@
   },
   {
    "store": "pnp",
-   "name": "Simba NikNaks Cheese Flavoured Maize Snack 135g",
-   "size": "135g",
-   "category": "snacks & sweets",
-   "price": 11.0,
-   "was_price": 15.99,
+   "name": "All Gold Tomato Sauce",
+   "size": "700ml",
+   "category": "pantry",
+   "price": 34.99,
+   "was_price": 41.99,
    "loyalty_price": null,
-   "promo_text": "2 For R22.00",
-   "multi_buy": {
-    "qty": 2,
-    "total": 22
-   },
+   "promo_text": null,
+   "multi_buy": null,
    "valid_until": null
   },
   {
@@ -258,11 +285,26 @@
   },
   {
    "store": "pnp",
-   "name": "Kellogg's Corn Flakes 750g",
-   "size": "750g",
-   "category": "pantry",
-   "price": 49.99,
-   "was_price": 74.99,
+   "name": "Doritos Sweet Chilli Pepper",
+   "size": "145g",
+   "category": "snacks & sweets",
+   "price": 25.99,
+   "was_price": null,
+   "loyalty_price": null,
+   "promo_text": "3 For R57.00",
+   "multi_buy": {
+    "qty": 3,
+    "total": 57
+   },
+   "valid_until": null
+  },
+  {
+   "store": "pnp",
+   "name": "Stork Country 40% Fat Spread",
+   "size": "1kg",
+   "category": "dairy & eggs",
+   "price": 47.99,
+   "was_price": 59.99,
    "loyalty_price": null,
    "promo_text": null,
    "multi_buy": null,
@@ -270,11 +312,26 @@
   },
   {
    "store": "pnp",
-   "name": "PnP All Purpose Potatoes 2kg",
+   "name": "Clover Tropika Limited Edition Assorted Low Fat Yoghurt",
+   "size": "6 x 100g",
+   "category": "dairy & eggs",
+   "price": 17.5,
+   "was_price": null,
+   "loyalty_price": null,
+   "promo_text": "2 For R35.00",
+   "multi_buy": {
+    "qty": 2,
+    "total": 35
+   },
+   "valid_until": null
+  },
+  {
+   "store": "pnp",
+   "name": "PnP All Purpose Potatoes",
    "size": "2kg",
    "category": "fruit & veg",
-   "price": 30.0,
-   "was_price": 44.99,
+   "price": 44.99,
+   "was_price": null,
    "loyalty_price": null,
    "promo_text": "5 For R150.00",
    "multi_buy": {
@@ -285,22 +342,22 @@
   },
   {
    "store": "pnp",
-   "name": "No Name 2 Ply Toilet Paper 18 Pack",
-   "size": "18 Pack",
-   "category": "household",
-   "price": 100.0,
-   "was_price": 119.99,
+   "name": "PnP Still Spring Water",
+   "size": "5L",
+   "category": "drinks",
+   "price": 26.99,
+   "was_price": null,
    "loyalty_price": null,
-   "promo_text": "2 For R200.00",
+   "promo_text": "2 For R45.00",
    "multi_buy": {
     "qty": 2,
-    "total": 200
+    "total": 45
    },
    "valid_until": null
   },
   {
    "store": "pnp",
-   "name": "Domestos Lavender Multipurpose Stain Removal Thick Bleach Cleaner 750ml",
+   "name": "Domestos Lavender Multipurpose Stain Removal Thick Bleach Cleaner",
    "size": "750ml",
    "category": "household",
    "price": 28.0,
@@ -315,85 +372,7 @@
   },
   {
    "store": "pnp",
-   "name": "Clover Tropika Limited Edition Assorted Low Fat Yoghurt 6 x 100g",
-   "size": "6 x 100g",
-   "category": "dairy & eggs",
-   "price": 17.5,
-   "was_price": 25.99,
-   "loyalty_price": null,
-   "promo_text": "2 For R35.00",
-   "multi_buy": {
-    "qty": 2,
-    "total": 35
-   },
-   "valid_until": null
-  },
-  {
-   "store": "pnp",
-   "name": "PnP English Cucumber",
-   "size": null,
-   "category": "fruit & veg",
-   "price": 16.99,
-   "was_price": null,
-   "loyalty_price": null,
-   "promo_text": "Combo For R60.00",
-   "multi_buy": null,
-   "valid_until": null
-  },
-  {
-   "store": "pnp",
-   "name": "Stork Country 40% Fat Spread 1kg",
-   "size": "1kg",
-   "category": "dairy & eggs",
-   "price": 47.99,
-   "was_price": 59.99,
-   "loyalty_price": null,
-   "promo_text": null,
-   "multi_buy": null,
-   "valid_until": null
-  },
-  {
-   "store": "pnp",
-   "name": "Doritos Sweet Chilli Pepper 145g",
-   "size": "145g",
-   "category": "snacks & sweets",
-   "price": 19.0,
-   "was_price": null,
-   "loyalty_price": null,
-   "promo_text": "3 For R57.00",
-   "multi_buy": {
-    "qty": 3,
-    "total": 57
-   },
-   "valid_until": null
-  },
-  {
-   "store": "pnp",
-   "name": "Sasko Premium Sliced Brown Bread 700g",
-   "size": "700g",
-   "category": "bakery",
-   "price": 14.99,
-   "was_price": 18.99,
-   "loyalty_price": null,
-   "promo_text": null,
-   "multi_buy": null,
-   "valid_until": null
-  },
-  {
-   "store": "pnp",
-   "name": "No Name Frozen Chicken Braaipack 5kg",
-   "size": "5kg",
-   "category": "meat & fish",
-   "price": 199.99,
-   "was_price": 244.99,
-   "loyalty_price": null,
-   "promo_text": null,
-   "multi_buy": null,
-   "valid_until": null
-  },
-  {
-   "store": "pnp",
-   "name": "Clover Full Cream Milk Fresh 2L",
+   "name": "Clover Full Cream Milk Fresh",
    "size": "2L",
    "category": "dairy & eggs",
    "price": 29.99,
@@ -405,22 +384,58 @@
   },
   {
    "store": "pnp",
-   "name": "Nescafe Original Cappuccino Sachets 10 Pack",
-   "size": "10 Pack",
-   "category": "drinks",
-   "price": 55.0,
-   "was_price": 79.99,
+   "name": "No Name 2 Ply Toilet Paper",
+   "size": "18 Pack",
+   "category": "household",
+   "price": 119.99,
+   "was_price": null,
    "loyalty_price": null,
-   "promo_text": "2 For R110.00",
+   "promo_text": "2 For R200.00",
    "multi_buy": {
     "qty": 2,
-    "total": 110
+    "total": 200
    },
    "valid_until": null
   },
   {
    "store": "pnp",
-   "name": "Bakers Tennis Biscuits 200g",
+   "name": "No Name Frozen Chicken Braaipack",
+   "size": "5kg",
+   "category": "meat & fish",
+   "price": 199.99,
+   "was_price": 244.99,
+   "loyalty_price": null,
+   "promo_text": null,
+   "multi_buy": null,
+   "valid_until": null
+  },
+  {
+   "store": "pnp",
+   "name": "Bokomo Weet-Bix Family Pack",
+   "size": "900g",
+   "category": "pantry",
+   "price": 69.99,
+   "was_price": null,
+   "loyalty_price": null,
+   "promo_text": null,
+   "multi_buy": null,
+   "valid_until": null
+  },
+  {
+   "store": "pnp",
+   "name": "Sasko Premium Sliced Brown Bread",
+   "size": "700g",
+   "category": "bakery",
+   "price": 14.99,
+   "was_price": 18.99,
+   "loyalty_price": null,
+   "promo_text": null,
+   "multi_buy": null,
+   "valid_until": null
+  },
+  {
+   "store": "pnp",
+   "name": "Bakers Tennis Biscuits",
    "size": "200g",
    "category": "snacks & sweets",
    "price": 23.0,
@@ -435,45 +450,9 @@
   },
   {
    "store": "pnp",
-   "name": "PnP Double Cream Plain Yoghurt 1kg",
-   "size": "1kg",
-   "category": "dairy & eggs",
-   "price": 37.99,
-   "was_price": 42.99,
-   "loyalty_price": null,
-   "promo_text": null,
-   "multi_buy": null,
-   "valid_until": null
-  },
-  {
-   "store": "pnp",
-   "name": "No Name White Sugar 2.5kg",
-   "size": "2.5kg",
-   "category": "pantry",
-   "price": 72.99,
-   "was_price": null,
-   "loyalty_price": null,
-   "promo_text": null,
-   "multi_buy": null,
-   "valid_until": null
-  },
-  {
-   "store": "pnp",
-   "name": "Blue Ribbon White Toaster Bread 700g",
-   "size": "700g",
-   "category": "bakery",
-   "price": 20.99,
-   "was_price": null,
-   "loyalty_price": null,
-   "promo_text": null,
-   "multi_buy": null,
-   "valid_until": null
-  },
-  {
-   "store": "pnp",
-   "name": "Clover Krush Fruit Juice 100% Cranberry 1.5L",
-   "size": "1.5L",
-   "category": "drinks",
+   "name": "Eskort Rindless Back Bacon",
+   "size": "200g",
+   "category": "meat & fish",
    "price": 39.99,
    "was_price": null,
    "loyalty_price": null,
@@ -483,82 +462,7 @@
   },
   {
    "store": "pnp",
-   "name": "Bokomo Weet-Bix Family Pack 900g",
-   "size": "900g",
-   "category": "pantry",
-   "price": 69.99,
-   "was_price": null,
-   "loyalty_price": null,
-   "promo_text": null,
-   "multi_buy": null,
-   "valid_until": null
-  },
-  {
-   "store": "pnp",
-   "name": "Sunlight Ultra Power Dishwashing Liquid 750ml",
-   "size": "750ml",
-   "category": "household",
-   "price": 33.99,
-   "was_price": null,
-   "loyalty_price": null,
-   "promo_text": null,
-   "multi_buy": null,
-   "valid_until": null
-  },
-  {
-   "store": "pnp",
-   "name": "PnP Live Well Maize Meal 10kg",
-   "size": "10kg",
-   "category": "pantry",
-   "price": 84.99,
-   "was_price": null,
-   "loyalty_price": null,
-   "promo_text": null,
-   "multi_buy": null,
-   "valid_until": null
-  },
-  {
-   "store": "pnp",
-   "name": "No Name Macaroni Pasta 500g",
-   "size": "500g",
-   "category": "pantry",
-   "price": 12.99,
-   "was_price": null,
-   "loyalty_price": null,
-   "promo_text": null,
-   "multi_buy": null,
-   "valid_until": null
-  },
-  {
-   "store": "pnp",
-   "name": "Sunlight Original Laundry Bar Soap 500g",
-   "size": "500g",
-   "category": "household",
-   "price": 25.0,
-   "was_price": 26.99,
-   "loyalty_price": null,
-   "promo_text": "2 For R50.00",
-   "multi_buy": {
-    "qty": 2,
-    "total": 50
-   },
-   "valid_until": null
-  },
-  {
-   "store": "pnp",
-   "name": "PnP Pork Pack",
-   "size": null,
-   "category": "meat & fish",
-   "price": 69.99,
-   "was_price": 76.99,
-   "loyalty_price": null,
-   "promo_text": "R69.99/kg (was R76.99/kg)",
-   "multi_buy": null,
-   "valid_until": null
-  },
-  {
-   "store": "pnp",
-   "name": "Robertsons Paprika Spice Refill 55g",
+   "name": "Robertsons Paprika Spice Refill",
    "size": "55g",
    "category": "pantry",
    "price": 12.5,
@@ -573,26 +477,59 @@
   },
   {
    "store": "pnp",
-   "name": "Knorr Cream Of Mushroom Soup 45g",
-   "size": "45g",
+   "name": "PnP Live Well Maize Meal",
+   "size": "10kg",
    "category": "pantry",
-   "price": 5.0,
-   "was_price": 6.99,
+   "price": 84.99,
+   "was_price": null,
    "loyalty_price": null,
-   "promo_text": "5 For R25.00",
-   "multi_buy": {
-    "qty": 5,
-    "total": 25
-   },
+   "promo_text": null,
+   "multi_buy": null,
    "valid_until": null
   },
   {
    "store": "pnp",
-   "name": "Knorr Aromat Original All Purpose Seasoning Spice Trio Refill 200g",
+   "name": "PnP Pork Pack",
+   "size": null,
+   "category": "meat & fish",
+   "price": 69.99,
+   "was_price": 76.99,
+   "loyalty_price": null,
+   "promo_text": "R69.99/kg",
+   "multi_buy": null,
+   "valid_until": null
+  },
+  {
+   "store": "pnp",
+   "name": "No Name White Sugar",
+   "size": "2.5kg",
+   "category": "pantry",
+   "price": 72.99,
+   "was_price": null,
+   "loyalty_price": null,
+   "promo_text": null,
+   "multi_buy": null,
+   "valid_until": null
+  },
+  {
+   "store": "pnp",
+   "name": "Blue Ribbon White Toaster Bread",
+   "size": "700g",
+   "category": "bakery",
+   "price": 20.99,
+   "was_price": null,
+   "loyalty_price": null,
+   "promo_text": null,
+   "multi_buy": null,
+   "valid_until": null
+  },
+  {
+   "store": "pnp",
+   "name": "Knorr Aromat Original All Purpose Seasoning Spice Trio Refill",
    "size": "200g",
    "category": "pantry",
-   "price": 22.0,
-   "was_price": 38.99,
+   "price": 38.99,
+   "was_price": null,
    "loyalty_price": null,
    "promo_text": "2 For R44.00",
    "multi_buy": {
@@ -603,52 +540,100 @@
   },
   {
    "store": "pnp",
-   "name": "Lux Soft Caress Soap 150g",
-   "size": "150g",
-   "category": "personal care",
-   "price": 13.5,
+   "name": "Sunlight Original Laundry Bar Soap",
+   "size": "500g",
+   "category": "household",
+   "price": 25.0,
    "was_price": null,
    "loyalty_price": null,
-   "promo_text": "2 For R27.00",
+   "promo_text": "2 For R50.00",
    "multi_buy": {
     "qty": 2,
-    "total": 27
+    "total": 50
    },
    "valid_until": null
   },
   {
    "store": "pnp",
-   "name": "Aquafresh Fresh & Minty Toothpaste 100ml",
-   "size": "100ml",
-   "category": "personal care",
-   "price": 16.0,
+   "name": "No Name Macaroni Pasta",
+   "size": "500g",
+   "category": "pantry",
+   "price": 12.99,
    "was_price": null,
    "loyalty_price": null,
-   "promo_text": "2 For R32.00",
+   "promo_text": null,
+   "multi_buy": null,
+   "valid_until": null
+  },
+  {
+   "store": "pnp",
+   "name": "PnP Double Cream Plain Yoghurt",
+   "size": "1kg",
+   "category": "dairy & eggs",
+   "price": 37.99,
+   "was_price": 42.99,
+   "loyalty_price": null,
+   "promo_text": null,
+   "multi_buy": null,
+   "valid_until": null
+  },
+  {
+   "store": "pnp",
+   "name": "Knorr Tasty Chicken With Robertsons Chicken Spice 2 in 1 Stew Mix",
+   "size": "45g",
+   "category": "pantry",
+   "price": 7.99,
+   "was_price": null,
+   "loyalty_price": null,
+   "promo_text": "5 For R25.00",
+   "multi_buy": {
+    "qty": 5,
+    "total": 25
+   },
+   "valid_until": null
+  },
+  {
+   "store": "pnp",
+   "name": "Parmalat Sliced Processed Gouda Cheese",
+   "size": "400g",
+   "category": "dairy & eggs",
+   "price": 69.99,
+   "was_price": 87.99,
+   "loyalty_price": null,
+   "promo_text": null,
+   "multi_buy": null,
+   "valid_until": null
+  },
+  {
+   "store": "pnp",
+   "name": "Sunlight Ultra Power Dishwashing Liquid",
+   "size": "750ml",
+   "category": "household",
+   "price": 33.99,
+   "was_price": null,
+   "loyalty_price": null,
+   "promo_text": null,
+   "multi_buy": null,
+   "valid_until": null
+  },
+  {
+   "store": "pnp",
+   "name": "Rama 70% Fat Spread Original",
+   "size": "500g",
+   "category": "dairy & eggs",
+   "price": 27.99,
+   "was_price": 36.99,
+   "loyalty_price": null,
+   "promo_text": "2 For R55.00",
    "multi_buy": {
     "qty": 2,
-    "total": 32
+    "total": 55
    },
    "valid_until": null
   },
   {
    "store": "pnp",
-   "name": "PnP Avocado",
-   "size": null,
-   "category": "fruit & veg",
-   "price": 13.33,
-   "was_price": null,
-   "loyalty_price": null,
-   "promo_text": "3 For R40.00",
-   "multi_buy": {
-    "qty": 3,
-    "total": 40
-   },
-   "valid_until": null
-  },
-  {
-   "store": "pnp",
-   "name": "Nestle KitKat 4 Finger Milk 41.5g",
+   "name": "Nestle KitKat 4 Finger Milk",
    "size": "41.5g",
    "category": "snacks & sweets",
    "price": 11.0,
@@ -663,37 +648,25 @@
   },
   {
    "store": "pnp",
-   "name": "McCain Skinny Cut Potato Fries 1kg",
-   "size": "1kg",
-   "category": "frozen",
-   "price": 50.0,
-   "was_price": 62.99,
+   "name": "Aquafresh Fresh & Minty Toothpaste",
+   "size": "100ml",
+   "category": "personal care",
+   "price": 16.0,
+   "was_price": null,
    "loyalty_price": null,
-   "promo_text": "2 For R100.00",
+   "promo_text": "2 For R32.00",
    "multi_buy": {
     "qty": 2,
-    "total": 100
+    "total": 32
    },
    "valid_until": null
   },
   {
    "store": "pnp",
-   "name": "Rama 70% Fat Spread Original 500g",
-   "size": "500g",
+   "name": "Danone Ultra Mel Vanilla Flavoured Custard",
+   "size": "1kg",
    "category": "dairy & eggs",
-   "price": 27.99,
-   "was_price": 36.99,
-   "loyalty_price": null,
-   "promo_text": null,
-   "multi_buy": null,
-   "valid_until": null
-  },
-  {
-   "store": "pnp",
-   "name": "Knorr Tasty Chicken With Robertsons Chicken Spice 2 in 1 Stew Mix 45g",
-   "size": "45g",
-   "category": "pantry",
-   "price": 7.99,
+   "price": 23.99,
    "was_price": null,
    "loyalty_price": null,
    "promo_text": null,
@@ -702,9 +675,33 @@
   },
   {
    "store": "pnp",
-   "name": "Flora Regular 50% Fat Spread 1kg",
-   "size": "1kg",
-   "category": "dairy & eggs",
+   "name": "Knorr Cream Of Mushroom Soup",
+   "size": "45g",
+   "category": "pantry",
+   "price": 6.99,
+   "was_price": null,
+   "loyalty_price": null,
+   "promo_text": null,
+   "multi_buy": null,
+   "valid_until": null
+  },
+  {
+   "store": "pnp",
+   "name": "PnP Dessert Topped Buns 6 Pack",
+   "size": "6 Pack",
+   "category": "bakery",
+   "price": 22.99,
+   "was_price": 25.99,
+   "loyalty_price": null,
+   "promo_text": null,
+   "multi_buy": null,
+   "valid_until": null
+  },
+  {
+   "store": "pnp",
+   "name": "Cremora Coffee & Tea Creamer",
+   "size": "750g",
+   "category": "pantry",
    "price": 54.99,
    "was_price": null,
    "loyalty_price": null,
@@ -714,11 +711,11 @@
   },
   {
    "store": "pnp",
-   "name": "PnP Cheddar Cheese 700g",
-   "size": "700g",
+   "name": "Lancewood Cheddar Cheese",
+   "size": "600g",
    "category": "dairy & eggs",
-   "price": 119.99,
-   "was_price": 129.99,
+   "price": 99.99,
+   "was_price": 136.99,
    "loyalty_price": null,
    "promo_text": null,
    "multi_buy": null,
@@ -726,7 +723,34 @@
   },
   {
    "store": "pnp",
-   "name": "Truda Flyers Cheese & Chives 100g",
+   "name": "Rama Spread Fat Spread 37% Tub",
+   "size": "1kg",
+   "category": "dairy & eggs",
+   "price": 36.99,
+   "was_price": 49.99,
+   "loyalty_price": null,
+   "promo_text": null,
+   "multi_buy": null,
+   "valid_until": null
+  },
+  {
+   "store": "pnp",
+   "name": "No Name Super Absorbent Roller Towels",
+   "size": "2 Pack",
+   "category": "household",
+   "price": 27.99,
+   "was_price": null,
+   "loyalty_price": null,
+   "promo_text": "3 For R60.00",
+   "multi_buy": {
+    "qty": 3,
+    "total": 60
+   },
+   "valid_until": null
+  },
+  {
+   "store": "pnp",
+   "name": "Truda Flyers Cheese & Chives",
    "size": "100g",
    "category": "snacks & sweets",
    "price": 11.5,
@@ -741,38 +765,44 @@
   },
   {
    "store": "pnp",
-   "name": "Danone Ultra Mel Vanilla Flavoured Custard 1kg",
-   "size": "1kg",
-   "category": "dairy & eggs",
-   "price": 23.99,
+   "name": "Red Bull Energy Drink",
+   "size": "250ml",
+   "category": "drinks",
+   "price": 14.5,
    "was_price": null,
    "loyalty_price": null,
-   "promo_text": null,
-   "multi_buy": null,
+   "promo_text": "2 For R29.00",
+   "multi_buy": {
+    "qty": 2,
+    "total": 29
+   },
    "valid_until": null
   },
   {
    "store": "pnp",
-   "name": "Parmalat Sliced Processed Gouda Cheese 400g",
-   "size": "400g",
-   "category": "dairy & eggs",
-   "price": 69.99,
-   "was_price": 87.99,
-   "loyalty_price": null,
-   "promo_text": null,
-   "multi_buy": null,
-   "valid_until": null
-  },
-  {
-   "store": "pnp",
-   "name": "Freshpak Rooibos Tagless Tea Bags 80 Pack",
+   "name": "Freshpak Rooibos Tagless Tea Bags",
    "size": "80 Pack",
-   "category": "drinks",
+   "category": "pantry",
    "price": 56.99,
    "was_price": null,
    "loyalty_price": null,
    "promo_text": null,
    "multi_buy": null,
+   "valid_until": null
+  },
+  {
+   "store": "pnp",
+   "name": "PnP Crumbed Chicken Burger",
+   "size": "400g",
+   "category": "frozen",
+   "price": 43.99,
+   "was_price": null,
+   "loyalty_price": null,
+   "promo_text": "2 For R69.99",
+   "multi_buy": {
+    "qty": 2,
+    "total": 69.99
+   },
    "valid_until": null
   },
   {
@@ -822,7 +852,7 @@
    "price": 19.0,
    "was_price": null,
    "loyalty_price": null,
-   "promo_text": "Buy Any 2 for R38 (Save R20)",
+   "promo_text": "Buy Any 2 for R38",
    "multi_buy": {
     "qty": 2,
     "total": 38
@@ -905,7 +935,7 @@
    "store": "spar",
    "name": "Ultramel Custard",
    "size": null,
-   "category": "pantry",
+   "category": "dairy & eggs",
    "price": 50.0,
    "was_price": null,
    "loyalty_price": null,

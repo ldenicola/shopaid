@@ -1,9 +1,9 @@
 {
- "updated": "2026-11-30T14:31+02:00",
+ "updated": "2026-12-04T05:44+02:00",
  "meals": [
   {
-   "title": "Boerewors with Pap and Chunky Tomato Relish",
-   "why": "Boerewors is R10 off per kg at Checkers with loyalty, and a 10kg bag of maize meal makes pap very cheap for the whole week.",
+   "title": "Boerewors Rolls with Tomato Smoor and Pap",
+   "why": "Boerewors is R10 cheaper per kg with the Checkers loyalty price, and a 10kg bag of maize meal makes pap very cheap per serving.",
    "time_minutes": 40,
    "uses": [
     {
@@ -12,36 +12,39 @@
      "price": 89.99
     },
     {
-     "item": "PnP Live Well Maize Meal 10kg",
+     "item": "Canned Chopped Tomatoes",
+     "store": "checkers",
+     "price": 14.99
+    },
+    {
+     "item": "PnP Live Well Maize Meal",
      "store": "pnp",
      "price": 84.99
     },
     {
-     "item": "Canned Chopped Tomatoes",
-     "store": "checkers",
-     "price": 14.99
+     "item": "PnP Hotdog Rolls 6 Pack",
+     "store": "pnp",
+     "price": 17.99
     }
    ],
    "also_need": [
     "onion",
-    "garlic",
-    "chilli or peri-peri flakes",
+    "oil",
     "salt",
     "sugar",
-    "cooking oil"
+    "chilli (optional)"
    ],
    "method": [
-    "Fry a chopped onion and garlic in a little oil until soft, then add the chopped tomatoes, a pinch of sugar, salt and chilli.",
-    "Simmer the relish for 15-20 minutes until thick.",
-    "Boil salted water and stir in the maize meal to make stiff pap. Cover and cook on low for 20 minutes.",
-    "Braai the boerewors over medium coals for about 15-20 minutes, turning once or twice.",
-    "Serve the wors with pap and relish. Use the oven or a pan if the weather is bad."
+    "Light the braai and cook the boerewors over medium coals for 20-25 minutes, turning occasionally.",
+    "Fry the sliced onion in oil until soft. Add the chopped tomatoes, a pinch of sugar, salt and chilli, then simmer for 15 minutes into a smoor.",
+    "Cook the pap: stir maize meal into boiling salted water, then cover and steam on low heat for 20 minutes.",
+    "Serve the wors in hotdog rolls or alongside the pap, with the tomato smoor spooned over."
    ]
   },
   {
-   "title": "Roast Butternut Soup with Gouda Toasties",
-   "why": "Butternut is only R14.99/kg at Checkers, and the Sasko loaf and sliced Gouda turn it into a filling vegetarian supper.",
-   "time_minutes": 40,
+   "title": "Creamy Butternut Macaroni Cheese Bake",
+   "why": "Butternut is only R14.99/kg and, blended into the sauce, it stretches the cheddar and keeps this vegetarian dinner cheap.",
+   "time_minutes": 50,
    "uses": [
     {
      "item": "Butternut",
@@ -49,92 +52,132 @@
      "price": 14.99
     },
     {
-     "item": "Clover Full Cream Milk Fresh 2L",
-     "store": "pnp",
-     "price": 29.99
-    },
-    {
-     "item": "Parmalat Sliced Processed Gouda Cheese 400g",
-     "store": "pnp",
-     "price": 69.99
-    },
-    {
-     "item": "Sasko Premium Sliced Brown Bread 700g",
-     "store": "pnp",
-     "price": 14.99
-    },
-    {
-     "item": "Rama 70% Fat Spread Original 500g",
-     "store": "pnp",
-     "price": 27.99
-    },
-    {
-     "item": "Knorr Aromat Original All Purpose Seasoning Spice Trio Refill 200g",
-     "store": "pnp",
-     "price": 22.0
-    }
-   ],
-   "also_need": [
-    "onion",
-    "garlic",
-    "vegetable stock cube",
-    "olive oil",
-    "black pepper"
-   ],
-   "method": [
-    "Peel and cube about 1kg of butternut. Roast it with oil and a sprinkle of Aromat at 200°C for 25 minutes.",
-    "Soften a chopped onion and garlic in a pot with a little Rama.",
-    "Add the roasted butternut, 500ml water with the stock cube and 250ml milk. Simmer for 5 minutes, then blend until smooth.",
-    "Make toasties with Rama-buttered bread and Gouda slices. Toast in a pan or sandwich press until golden.",
-    "Serve the hot soup with the toasties for dipping."
-   ]
-  },
-  {
-   "title": "20-Minute Creamy Tuna and Mushroom Macaroni",
-   "why": "Macaroni at R12.99, a R5 soup packet and a R18 tin of tuna make a full family dinner for under R40 in specials.",
-   "time_minutes": 20,
-   "uses": [
-    {
-     "item": "No Name Macaroni Pasta 500g",
+     "item": "No Name Macaroni Pasta",
      "store": "pnp",
      "price": 12.99
     },
     {
-     "item": "No Name Live Well Shredded Tuna in Salt Water 170g",
+     "item": "Lancewood Cheddar Cheese",
      "store": "pnp",
-     "price": 18.0
+     "price": 99.99
     },
     {
-     "item": "Knorr Cream Of Mushroom Soup 45g",
-     "store": "pnp",
-     "price": 5.0
+     "item": "Clover Full Cream Fresh Milk",
+     "store": "checkers",
+     "price": 29.99
     },
     {
-     "item": "PnP English Cucumber",
+     "item": "Rama 70% Fat Spread Original",
      "store": "pnp",
-     "price": 16.99
+     "price": 27.99
     }
    ],
    "also_need": [
-    "milk",
-    "onion",
-    "frozen peas (optional)",
-    "lemon",
-    "salt and pepper",
-    "oil"
+    "flour",
+    "salt",
+    "pepper",
+    "mustard powder (optional)",
+    "nutmeg (optional)"
    ],
    "method": [
-    "Boil the macaroni in salted water for about 10 minutes, then drain and keep a splash of the cooking water.",
-    "Fry a chopped onion in oil until soft. Whisk the soup powder into 400ml cold milk or water and stir it into the onion until it thickens.",
-    "Fold in the drained tuna, the macaroni and the peas if using. Loosen with the pasta water if needed.",
-    "Slice the cucumber and dress it with lemon juice, salt and pepper.",
-    "Serve the pasta with the cucumber salad on the side."
+    "Heat the oven to 190°C. Peel and cube about 500g butternut, boil until soft, then mash. Boil the macaroni in salted water until just al dente and drain.",
+    "Melt the Rama in a pot, stir in 2 Tbsp flour, then slowly whisk in 2 cups milk until thickened.",
+    "Stir in the mashed butternut and most of the grated cheddar. Season with salt, pepper and mustard.",
+    "Mix the sauce through the macaroni and tip into a baking dish. Top with the remaining cheese.",
+    "Bake for 25 minutes until golden and bubbling."
    ]
   },
   {
-   "title": "Classic Beef Cottage Pie",
-   "why": "Lean beef mince is R10 cheaper per kg with Checkers loyalty, and the 2kg bag of potatoes at R30 stretches it into two meals.",
+   "title": "Bacon, Cheddar and Tomato Frittata with Toast",
+   "why": "Large eggs are R59.99 for 18 with the Checkers loyalty price, so this dinner is cheap, filling and ready fast.",
+   "time_minutes": 25,
+   "uses": [
+    {
+     "item": "Nulaid Large Eggs",
+     "store": "checkers",
+     "price": 59.99
+    },
+    {
+     "item": "Eskort Rindless Back Bacon",
+     "store": "pnp",
+     "price": 39.99
+    },
+    {
+     "item": "Lancewood Cheddar Cheese",
+     "store": "pnp",
+     "price": 99.99
+    },
+    {
+     "item": "Canned Chopped Tomatoes",
+     "store": "checkers",
+     "price": 14.99
+    },
+    {
+     "item": "Sasko Premium Sliced Brown Bread",
+     "store": "pnp",
+     "price": 14.99
+    }
+   ],
+   "also_need": [
+    "oil",
+    "onion",
+    "salt",
+    "pepper"
+   ],
+   "method": [
+    "Chop the bacon and fry it with a little onion in an ovenproof pan until crisp.",
+    "Whisk 8 eggs with salt, pepper and half the grated cheddar.",
+    "Pour the eggs over the bacon and cook on low heat for 5 minutes until the edges set.",
+    "Top with the remaining cheese and grill for 5 minutes until puffed and golden.",
+    "Warm the chopped tomatoes with a pinch of salt as a quick side sauce. Serve the frittata with toast."
+   ]
+  },
+  {
+   "title": "Slow Oven-Baked Paprika Chicken with Potatoes",
+   "why": "A 5kg chicken braaipack works out to a few rand per portion, and one tray bake gives you leftovers for lunches.",
    "time_minutes": 90,
+   "uses": [
+    {
+     "item": "No Name Frozen Chicken Braaipack",
+     "store": "pnp",
+     "price": 199.99
+    },
+    {
+     "item": "PnP All Purpose Potatoes",
+     "store": "pnp",
+     "price": 44.99
+    },
+    {
+     "item": "Robertsons Paprika Spice Refill",
+     "store": "pnp",
+     "price": 12.5
+    },
+    {
+     "item": "Knorr Tasty Chicken With Robertsons Chicken Spice 2 in 1 Stew Mix",
+     "store": "pnp",
+     "price": 7.99
+    }
+   ],
+   "also_need": [
+    "oil",
+    "garlic",
+    "onion",
+    "salt",
+    "pepper",
+    "lemon (optional)"
+   ],
+   "method": [
+    "Thaw the braaipack overnight in the fridge, then take out about 8 pieces and pat dry. Freeze the rest. Heat the oven to 180°C.",
+    "Mix the paprika, the stew mix powder, oil, garlic, salt and pepper into a paste and rub it over the chicken.",
+    "Cut the potatoes into wedges and onions into chunks, and spread them in a large roasting tray. Nestle the chicken on top.",
+    "Roast for 75-90 minutes, basting once or twice, until the chicken is golden and cooked through.",
+    "Serve with a green salad or steamed veg."
+   ]
+  },
+  {
+   "title": "Cottage Pie with Butternut Mash Topping",
+   "why": "Lean beef mince is R99.99/kg with the Checkers loyalty price, and butternut and potatoes are cheap bulk for the topping.",
+   "time_minutes": 70,
    "uses": [
     {
      "item": "Lean Beef Mince",
@@ -142,136 +185,84 @@
      "price": 99.99
     },
     {
-     "item": "PnP All Purpose Potatoes 2kg",
-     "store": "pnp",
-     "price": 30.0
-    },
-    {
      "item": "Canned Chopped Tomatoes",
      "store": "checkers",
      "price": 14.99
     },
     {
-     "item": "Rama 70% Fat Spread Original 500g",
+     "item": "PnP All Purpose Potatoes",
      "store": "pnp",
-     "price": 27.99
+     "price": 44.99
     },
     {
-     "item": "Clover Full Cream Milk Fresh 2L",
-     "store": "pnp",
-     "price": 29.99
+     "item": "Butternut",
+     "store": "checkers",
+     "price": 14.99
     },
     {
-     "item": "Knorr Aromat Original All Purpose Seasoning Spice Trio Refill 200g",
+     "item": "Rama Spread Fat Spread 37% Tub",
      "store": "pnp",
-     "price": 22.0
+     "price": 36.99
     }
    ],
    "also_need": [
     "onion",
     "carrots",
     "garlic",
-    "tomato paste",
-    "Worcestershire sauce",
-    "oil"
+    "beef stock cube",
+    "salt",
+    "pepper",
+    "milk (optional, for mash)"
    ],
    "method": [
-    "Brown 500g mince with a chopped onion, garlic and grated carrot. Season with Aromat and a splash of Worcestershire sauce.",
-    "Add the chopped tomatoes and a spoon of tomato paste. Simmer for 20-25 minutes until thick.",
-    "Boil about 1kg of peeled potatoes until soft. Mash with Rama and a splash of milk.",
-    "Spoon the mince into an ovenproof dish and top with the mash. Rough it up with a fork.",
-    "Bake at 190°C for 30-35 minutes until golden on top."
+    "Peel and cube the potatoes and butternut, boil until soft, then mash with Rama, salt and pepper.",
+    "Brown the mince with onion, garlic and grated carrot in a large pan.",
+    "Add the chopped tomatoes and stock cube and simmer for 15-20 minutes until thick.",
+    "Spoon the mince into a baking dish and cover with the mash, rough up the top with a fork.",
+    "Bake at 190°C for 25-30 minutes until golden on top."
    ]
   },
   {
-   "title": "Paprika Chicken and Butternut Tray Bake",
-   "why": "The 5kg braaipack works out to about R40/kg. Cook a tray tonight and freeze the rest in family-sized portions.",
-   "time_minutes": 75,
+   "title": "Tuna and Potato Cakes with Yoghurt Dip",
+   "why": "A single tin of tuna plus potatoes and eggs makes a cheap, filling dinner for the family.",
+   "time_minutes": 40,
    "uses": [
     {
-     "item": "No Name Frozen Chicken Braaipack 5kg",
+     "item": "No Name Live Well Shredded Tuna in Salt Water",
      "store": "pnp",
-     "price": 199.99
+     "price": 21.99
     },
     {
-     "item": "Robertsons Paprika Spice Refill 55g",
+     "item": "PnP All Purpose Potatoes",
      "store": "pnp",
-     "price": 12.5
+     "price": 44.99
     },
     {
-     "item": "Knorr Tasty Chicken With Robertsons Chicken Spice 2 in 1 Stew Mix 45g",
+     "item": "PnP Large Eggs 6 Pack",
      "store": "pnp",
-     "price": 7.99
+     "price": 22.99
     },
     {
-     "item": "Butternut",
-     "store": "checkers",
-     "price": 14.99
+     "item": "PnP Double Cream Plain Yoghurt",
+     "store": "pnp",
+     "price": 37.99
     }
    ],
    "also_need": [
-    "cooking oil",
-    "garlic",
+    "onion",
+    "flour or breadcrumbs",
+    "oil",
     "lemon",
-    "salt and pepper"
+    "salt",
+    "pepper",
+    "fresh herbs (optional)"
    ],
    "method": [
-    "Thaw the chicken pieces you need overnight in the fridge, and refreeze the rest in portions.",
-    "Mix the Tasty Chicken seasoning from the stew mix with 2 tbsp paprika, oil, crushed garlic and lemon juice. Rub it all over the chicken.",
-    "Cube the butternut with the skin on and spread it in a roasting tray. Place the chicken on top.",
-    "Roast at 200°C for 45-55 minutes, basting once, until the juices run clear and the skin is crisp.",
-    "Serve with the pan juices spooned over."
-   ]
-  },
-  {
-   "title": "Sticky Tomato-Glazed Pork with Oven Fries and Avocado Salad",
-   "why": "A PnP Pork Pack at R69.99 plus the R50 McCain fries gives a fast family dinner, and the All Gold tomato sauce makes a quick glaze.",
-   "time_minutes": 45,
-   "uses": [
-    {
-     "item": "PnP Pork Pack",
-     "store": "pnp",
-     "price": 69.99
-    },
-    {
-     "item": "All Gold Tomato Sauce 700ml",
-     "store": "pnp",
-     "price": 34.99
-    },
-    {
-     "item": "McCain Skinny Cut Potato Fries 1kg",
-     "store": "pnp",
-     "price": 50.0
-    },
-    {
-     "item": "PnP Avocado",
-     "store": "pnp",
-     "price": 13.33
-    },
-    {
-     "item": "PnP English Cucumber",
-     "store": "pnp",
-     "price": 16.99
-    },
-    {
-     "item": "Robertsons Paprika Spice Refill 55g",
-     "store": "pnp",
-     "price": 12.5
-    }
-   ],
-   "also_need": [
-    "soy sauce or Worcestershire sauce",
-    "honey or brown sugar",
-    "garlic",
-    "lemon",
-    "salt and pepper"
-   ],
-   "method": [
-    "Mix 4 tbsp tomato sauce with a splash of soy or Worcestershire sauce, honey, crushed garlic and a teaspoon of paprika.",
-    "Season the pork pieces with salt and pepper and brush them with half the glaze.",
-    "Roast the pork on a tray at 200°C for 25-30 minutes, brushing with the rest of the glaze halfway. Check that it is cooked through.",
-    "Bake the McCain fries on a second tray according to the packet, usually 15-20 minutes.",
-    "Toss diced avocado and cucumber with lemon juice, salt and pepper, and serve with the pork and fries."
+    "Boil about 600g peeled, cubed potatoes until soft, drain well and mash roughly.",
+    "Mix in the drained tuna, 1 egg, finely chopped onion, salt, pepper and a spoon of flour to bind.",
+    "Shape into 8 patties and dust lightly with flour or breadcrumbs.",
+    "Shallow-fry in oil for 3-4 minutes per side until golden.",
+    "Stir salt, lemon juice and herbs into the yoghurt for a dip, and serve with a green salad."
    ]
   }
  ]
