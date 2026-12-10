@@ -1,161 +1,51 @@
 {
- "updated": "2026-12-07T14:19+02:00",
+ "updated": "2026-12-10T19:28+02:00",
  "meals": [
   {
-   "title": "Boerewors Rolls with Tomato Smoor",
-   "why": "Boerewors is on special at Checkers (R89.99/kg with loyalty card), and the hotdog rolls and canned tomatoes are cheap add-ons for a classic braai dinner.",
-   "time_minutes": 40,
+   "title": "Braai Boerewors with Pap and Tomato Smoor",
+   "why": "Checkers boerewors is R89.99/kg with loyalty, and the 10kg maize meal and canned tomatoes make the pap and smoor almost free.",
+   "time_minutes": 45,
    "uses": [
     {
      "item": "Boerewors Traditional",
      "store": "checkers",
-     "price": 99.99
-    },
-    {
-     "item": "PnP Hotdog Rolls 6 Pack",
-     "store": "pnp",
-     "price": 17.99
-    },
-    {
-     "item": "Canned Chopped Tomatoes",
-     "store": "checkers",
-     "price": 14.99
-    }
-   ],
-   "also_need": [
-    "onion",
-    "brown sugar or white sugar",
-    "chilli flakes",
-    "cooking oil",
-    "salt and pepper"
-   ],
-   "method": [
-    "Get the coals going and braai the boerewors coil over medium heat for 15-20 minutes, turning once.",
-    "Meanwhile, soften a sliced onion in oil in a pot or pan on the braai grid.",
-    "Add the chopped tomatoes, a pinch of sugar, chilli, salt and pepper. Simmer for 10-15 minutes until thick.",
-    "Cut the wors into lengths and serve in the hotdog rolls topped with the smoor."
-   ]
-  },
-  {
-   "title": "Shakshuka with Toast (Vegetarian)",
-   "why": "Eggs, canned tomatoes and paprika are all on special this week, so a hearty meatless dinner costs very little.",
-   "time_minutes": 25,
-   "uses": [
-    {
-     "item": "Nulaid Large Eggs",
-     "store": "checkers",
-     "price": 64.99
-    },
-    {
-     "item": "Canned Chopped Tomatoes",
-     "store": "checkers",
-     "price": 14.99
-    },
-    {
-     "item": "Robertsons Paprika Spice Refill 55g",
-     "store": "pnp",
-     "price": 12.5
-    },
-    {
-     "item": "Blue Ribbon White Toaster Bread 700g",
-     "store": "pnp",
-     "price": 20.99
-    }
-   ],
-   "also_need": [
-    "onion",
-    "garlic",
-    "cumin",
-    "chilli",
-    "olive oil",
-    "salt and pepper"
-   ],
-   "method": [
-    "Fry a chopped onion and garlic in oil until soft, then stir in 2 tsp paprika, cumin and chilli.",
-    "Add the chopped tomatoes and simmer for 8-10 minutes until thickened. Season well.",
-    "Make little wells in the sauce and crack in the eggs. Cover and cook for 5-6 minutes until the whites are set.",
-    "Serve straight from the pan with toasted slices of toaster bread."
-   ]
-  },
-  {
-   "title": "Crumbed Chicken Burgers with Fries and Crunchy Salad",
-   "why": "The crumbed burgers, frozen fries and salad veg are all on special, so this needs almost no prep and takes under 30 minutes.",
-   "time_minutes": 25,
-   "uses": [
-    {
-     "item": "PnP Crumbed Chicken Burger 400g",
-     "store": "pnp",
-     "price": 35.0
-    },
-    {
-     "item": "McCain Skinny Cut Potato Fries 1kg",
-     "store": "pnp",
-     "price": 50.0
-    },
-    {
-     "item": "PnP English Cucumber",
-     "store": "pnp",
-     "price": 16.99
-    },
-    {
-     "item": "PnP Slicing Tomatoes 2 Pack",
-     "store": "pnp",
-     "price": 14.99
-    }
-   ],
-   "also_need": [
-    "burger buns",
-    "mayonnaise",
-    "lettuce (optional)",
-    "salt and vinegar"
-   ],
-   "method": [
-    "Heat the oven to 220°C and spread the fries on a tray. Bake for 18-20 minutes, turning once.",
-    "Cook the crumbed chicken burgers in the oven or in a pan for 12-15 minutes until golden and cooked through.",
-    "Slice the cucumber and tomatoes, then toss with salt and a splash of vinegar.",
-    "Build the burgers in toasted buns with mayo and salad, and serve with the fries."
-   ]
-  },
-  {
-   "title": "Slow-Baked Gammon with Roast Potatoes",
-   "why": "Gammon at R89.99 from Spar, plus the 2kg bag of potatoes, makes a roast that gives you leftovers for sandwiches and lunchboxes.",
-   "time_minutes": 120,
-   "uses": [
-    {
-     "item": "Boneless Mini/Med Gammon",
-     "store": "spar",
      "price": 89.99
     },
     {
-     "item": "PnP All Purpose Potatoes 2kg",
+     "item": "PnP Live Well Maize Meal",
      "store": "pnp",
-     "price": 44.99
+     "price": 84.99
+    },
+    {
+     "item": "Canned Chopped Tomatoes",
+     "store": "checkers",
+     "price": 14.99
     }
    ],
    "also_need": [
-    "mustard",
-    "apricot jam or honey",
-    "cloves (optional)",
-    "olive oil",
-    "salt and rosemary"
+    "onion",
+    "salt",
+    "oil",
+    "chilli or curry powder (optional)",
+    "braai wood or charcoal"
    ],
    "method": [
-    "Simmer the gammon in a pot of water for about 30-40 minutes, then drain. Heat the oven to 180°C.",
-    "Score the fat, brush with mustard and jam or honey, and stud with cloves if you like.",
-    "Toss chunked potatoes in oil, salt and rosemary and spread around the gammon in a roasting tray.",
-    "Bake for 60-75 minutes, basting the gammon once or twice, until the glaze is sticky and the potatoes are crisp.",
-    "Rest the gammon for 10 minutes before slicing."
+    "Light the fire and let the coals burn down to medium heat.",
+    "Fry the sliced onion in oil in a pot until soft, then add the chopped tomatoes, salt and a pinch of chilli. Simmer 15-20 minutes until thick.",
+    "Bring salted water to the boil, stir in maize meal to make a stiff pap, then cover on low heat for 20 minutes.",
+    "Braai the boerewors over medium coals for 15-20 minutes, turning once or twice, until cooked through.",
+    "Serve the wors with pap and the tomato smoor."
    ]
   },
   {
-   "title": "Butternut-Topped Cottage Pie",
-   "why": "Lean mince is on special at Checkers, and cheap butternut (R14.99/kg) makes a sweet mash topping that stretches the meal.",
-   "time_minutes": 65,
+   "title": "Butternut Mac and Cheese Bake (Vegetarian)",
+   "why": "Butternut is only R14.99/kg and goes into the cheese sauce to stretch the gouda and add sweetness.",
+   "time_minutes": 50,
    "uses": [
     {
-     "item": "Lean Beef Mince",
-     "store": "checkers",
-     "price": 109.99
+     "item": "No Name Macaroni Pasta",
+     "store": "pnp",
+     "price": 12.99
     },
     {
      "item": "Butternut",
@@ -163,40 +53,79 @@
      "price": 14.99
     },
     {
-     "item": "Canned Chopped Tomatoes",
+     "item": "Parmalat Sliced Processed Gouda Cheese",
+     "store": "pnp",
+     "price": 69.99
+    },
+    {
+     "item": "Clover Full Cream Fresh Milk",
      "store": "checkers",
-     "price": 14.99
+     "price": 29.99
     },
     {
-     "item": "Lancewood Cheddar Cheese 600g",
+     "item": "Rama 70% Fat Spread Original",
      "store": "pnp",
-     "price": 99.99
-    },
-    {
-     "item": "Knorr Aromat Original All Purpose Seasoning Spice Trio Refill 200g",
-     "store": "pnp",
-     "price": 22.0
+     "price": 27.99
     }
    ],
    "also_need": [
-    "onion",
-    "carrot",
-    "garlic",
-    "mixed herbs",
-    "oil",
-    "milk or butter for the mash"
+    "flour",
+    "salt and pepper",
+    "nutmeg (optional)"
    ],
    "method": [
-    "Peel and cube the butternut, boil for 15-20 minutes until soft, then mash with a little butter or milk. Heat the oven to 190°C.",
-    "Brown the mince with onion, carrot and garlic. Add the chopped tomatoes, Aromat and mixed herbs, and simmer for 15 minutes.",
-    "Spoon the mince into an ovenproof dish and spread the mash over the top.",
-    "Scatter with grated cheddar and bake for 25-30 minutes until golden and bubbling."
+    "Heat the oven to 190°C. Boil the macaroni until just al dente, then drain.",
+    "Peel and cube about 400g butternut and boil or steam until soft, then mash.",
+    "Melt 2 tbsp Rama, stir in 2 tbsp flour, then whisk in about 500ml milk until thickened.",
+    "Stir in the mashed butternut and torn gouda slices until melted, then season.",
+    "Mix the sauce with the macaroni, tip into a baking dish and top with extra gouda.",
+    "Bake 20-25 minutes until golden and bubbling."
    ]
   },
   {
-   "title": "Creamy Mushroom Chicken Macaroni",
-   "why": "A 4kg bag of mixed chicken portions is cheap per portion, and a R5 mushroom soup sachet and R12.99 macaroni turn it into a creamy family dinner.",
-   "time_minutes": 50,
+   "title": "Crumbed Chicken Burgers with Fries and Tomato Salad",
+   "why": "Everything cooks fast from the freezer or fridge, and the burgers, fries and tomatoes are all on special at PnP.",
+   "time_minutes": 25,
+   "uses": [
+    {
+     "item": "PnP Crumbed Chicken Burger",
+     "store": "pnp",
+     "price": 35.0
+    },
+    {
+     "item": "McCain Skinny Cut Potato Fries",
+     "store": "pnp",
+     "price": 50.0
+    },
+    {
+     "item": "PnP Slicing Tomatoes",
+     "store": "pnp",
+     "price": 14.99
+    },
+    {
+     "item": "Nola Original Mayonnaise",
+     "store": "pnp",
+     "price": 40.0
+    }
+   ],
+   "also_need": [
+    "burger buns",
+    "lettuce",
+    "salt",
+    "oil"
+   ],
+   "method": [
+    "Heat the oven to 220°C and bake the fries for 15-20 minutes, shaking the tray halfway.",
+    "Bake or shallow-fry the chicken burgers according to the pack, about 12-15 minutes, turning once.",
+    "Slice the tomatoes and season with salt.",
+    "Toast the buns and spread with Nola mayo.",
+    "Build the burgers with chicken, tomato and lettuce, and serve with the fries."
+   ]
+  },
+  {
+   "title": "Oven-Baked Chicken Stew with Butternut",
+   "why": "A 4kg Spar chicken pack gives several meals, and the stew mix and tomatoes build the sauce cheaply.",
+   "time_minutes": 90,
    "uses": [
     {
      "item": "IQF Chicken Mixed Portions",
@@ -204,33 +133,128 @@
      "price": 189.99
     },
     {
-     "item": "Knorr Cream Of Mushroom Soup 45g",
+     "item": "Knorr Tasty Chicken With Robertsons Chicken Spice 2 in 1 Stew Mix",
      "store": "pnp",
-     "price": 5.0
+     "price": 7.99
     },
     {
-     "item": "No Name Macaroni Pasta 500g",
-     "store": "pnp",
-     "price": 12.99
+     "item": "Canned Chopped Tomatoes",
+     "store": "checkers",
+     "price": 14.99
     },
     {
-     "item": "Clover Full Cream Fresh Milk 2L",
+     "item": "Butternut",
+     "store": "checkers",
+     "price": 14.99
+    },
+    {
+     "item": "Robertsons Paprika Spice Refill",
      "store": "pnp",
-     "price": 29.99
+     "price": 12.5
     }
    ],
    "also_need": [
     "onion",
     "garlic",
-    "frozen peas or broccoli (optional)",
     "oil",
+    "rice or bread to serve",
     "salt and pepper"
    ],
    "method": [
-    "Brown about 6-8 thawed chicken pieces in oil in a large pot, then add chopped onion and garlic. Freeze the rest of the bag.",
-    "Whisk the soup sachet into 2 cups of milk and 1 cup of water. Pour over the chicken, cover and simmer for 25 minutes.",
-    "Stir in the macaroni and a little more water if needed. Cook for 10-12 minutes until the pasta is tender and the sauce is creamy.",
-    "Fold in peas or broccoli for the last few minutes, season and serve."
+    "Thaw about 1kg of chicken pieces (freeze the rest) and heat the oven to 180°C.",
+    "Brown the chicken in oil with a teaspoon of paprika, then move it to a deep casserole dish.",
+    "Fry the onion and garlic, then add the chopped tomatoes, the stew mix and 250ml water. Stir until combined.",
+    "Pour the sauce over the chicken, add cubed butternut, cover and bake 60-70 minutes.",
+    "Uncover for the last 10 minutes to thicken the sauce, and serve with rice or bread."
+   ]
+  },
+  {
+   "title": "Cape Malay-Style Bobotie",
+   "why": "Beef mince is R99.99/kg with loyalty, and the bread, milk and eggs for the topping are all on special.",
+   "time_minutes": 70,
+   "uses": [
+    {
+     "item": "Lean Beef Mince",
+     "store": "checkers",
+     "price": 99.99
+    },
+    {
+     "item": "Sasko Premium Sliced Brown Bread",
+     "store": "pnp",
+     "price": 14.99
+    },
+    {
+     "item": "Clover Full Cream Fresh Milk",
+     "store": "checkers",
+     "price": 29.99
+    },
+    {
+     "item": "Nulaid Large Eggs",
+     "store": "checkers",
+     "price": 59.99
+    }
+   ],
+   "also_need": [
+    "onion",
+    "curry powder",
+    "turmeric",
+    "chutney",
+    "raisins",
+    "bay leaves",
+    "oil",
+    "salt",
+    "rice to serve"
+   ],
+   "method": [
+    "Heat the oven to 180°C. Soak 2 slices of bread in 150ml milk, then squeeze out and keep the milk.",
+    "Fry the onion in oil, add the curry powder and turmeric, then brown 500g mince.",
+    "Mix in the soaked bread, chutney, raisins, salt and a splash of the leftover milk, then press into a baking dish.",
+    "Beat 2 eggs with the remaining milk and pour over the top. Add bay leaves.",
+    "Bake 35-40 minutes until the custard is set and golden, and serve with rice."
+   ]
+  },
+  {
+   "title": "Tuna Cheese Melts with Tomato",
+   "why": "Pantry tuna, toaster bread and gouda make a fast, cheap dinner, and the leftover mayo goes into lunchboxes.",
+   "time_minutes": 15,
+   "uses": [
+    {
+     "item": "No Name Live Well Shredded Tuna in Salt Water",
+     "store": "pnp",
+     "price": 18.0
+    },
+    {
+     "item": "Blue Ribbon White Toaster Bread",
+     "store": "pnp",
+     "price": 17.99
+    },
+    {
+     "item": "Parmalat Sliced Processed Gouda Cheese",
+     "store": "pnp",
+     "price": 69.99
+    },
+    {
+     "item": "Nola Original Mayonnaise",
+     "store": "pnp",
+     "price": 40.0
+    },
+    {
+     "item": "PnP Slicing Tomatoes",
+     "store": "pnp",
+     "price": 14.99
+    }
+   ],
+   "also_need": [
+    "onion or spring onion",
+    "black pepper",
+    "lemon juice (optional)"
+   ],
+   "method": [
+    "Drain the tuna and mix with 2-3 tbsp Nola mayo, finely chopped onion, pepper and a squeeze of lemon.",
+    "Toast the bread lightly and heat the grill to high.",
+    "Spread the tuna mix on the toast, top with a tomato slice and a slice of gouda.",
+    "Grill 3-5 minutes until the cheese is melted and bubbling.",
+    "Serve with the remaining sliced tomato on the side."
    ]
   }
  ]
