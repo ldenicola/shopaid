@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T19:28+02:00",
+ "updated": "2026-12-14T20:08+02:00",
  "sources": {
   "checkers": {
    "name": "Checkers / Shoprite",
@@ -26,12 +26,13 @@
    "urls": [
     {
      "url": "https://www.pnp.co.za/c/pnpbase?query=:relevance:allCategories:pnpbase:isOnPromotion:On%20Promotion",
-     "ok": true,
-     "deals": 49
+     "ok": false,
+     "deals": 0
     }
    ],
-   "status": "ok",
-   "count": 49
+   "status": "stale",
+   "count": 0,
+   "note": "No deals found this run; showing the previous run's deals."
   },
   "woolworths": {
    "name": "Woolworths",
@@ -877,9 +878,9 @@
    "size": "2 L",
    "category": "dairy & eggs",
    "price": 31.99,
-   "was_price": null,
+   "was_price": 36.99,
    "loyalty_price": null,
-   "promo_text": "Save R 5.00",
+   "promo_text": "Save R5",
    "multi_buy": null,
    "valid_until": "2026-12-27"
   },
@@ -899,11 +900,11 @@
    "store": "spar",
    "name": "IQF Chicken Mixed Portions",
    "size": "4 kg",
-   "category": "frozen",
+   "category": "meat & fish",
    "price": 189.99,
-   "was_price": null,
+   "was_price": 249.99,
    "loyalty_price": null,
-   "promo_text": "Save R 60.00",
+   "promo_text": "Save R60",
    "multi_buy": null,
    "valid_until": "2026-12-27"
   },
@@ -923,11 +924,11 @@
    "store": "spar",
    "name": "Eet-Sum-Mor",
    "size": "200 g",
-   "category": "other",
+   "category": "pantry",
    "price": 28.99,
-   "was_price": null,
+   "was_price": 36.99,
    "loyalty_price": null,
-   "promo_text": "Save R 8.00",
+   "promo_text": "Save R8",
    "multi_buy": null,
    "valid_until": "2026-12-27"
   },
@@ -937,9 +938,9 @@
    "size": "2 kg",
    "category": "household",
    "price": 56.99,
-   "was_price": null,
+   "was_price": 69.99,
    "loyalty_price": null,
-   "promo_text": "Save R 13.00",
+   "promo_text": "Save R13",
    "multi_buy": null,
    "valid_until": "2026-12-27"
   },
@@ -949,9 +950,9 @@
    "size": null,
    "category": "drinks",
    "price": 46.99,
-   "was_price": null,
+   "was_price": 66.99,
    "loyalty_price": null,
-   "promo_text": "Save R 20.00",
+   "promo_text": "Save R20",
    "multi_buy": null,
    "valid_until": "2026-12-27"
   },
@@ -963,7 +964,7 @@
    "price": 60.0,
    "was_price": null,
    "loyalty_price": null,
-   "promo_text": "Buy Any 2 for R120.00",
+   "promo_text": "Buy Any 2 for R120.00, Save R40",
    "multi_buy": {
     "qty": 2,
     "total": 120
@@ -976,9 +977,9 @@
    "size": "1 kg",
    "category": "pantry",
    "price": 48.0,
-   "was_price": null,
+   "was_price": 74.0,
    "loyalty_price": null,
-   "promo_text": "Save R 26.00",
+   "promo_text": "Save R26",
    "multi_buy": null,
    "valid_until": "2026-12-27"
   },
@@ -988,9 +989,9 @@
    "size": "120 g",
    "category": "snacks & sweets",
    "price": 40.0,
-   "was_price": null,
+   "was_price": 50.0,
    "loyalty_price": null,
-   "promo_text": "Save R 10.00",
+   "promo_text": "Save R10",
    "multi_buy": null,
    "valid_until": "2026-12-27"
   }
