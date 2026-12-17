@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T20:08+02:00",
+ "updated": "2026-12-17T11:03+02:00",
  "sources": {
   "checkers": {
    "name": "Checkers / Shoprite",
@@ -878,9 +878,9 @@
    "size": "2 L",
    "category": "dairy & eggs",
    "price": 31.99,
-   "was_price": 36.99,
+   "was_price": null,
    "loyalty_price": null,
-   "promo_text": "Save R5",
+   "promo_text": "Save R 5.00",
    "multi_buy": null,
    "valid_until": "2026-12-27"
   },
@@ -902,9 +902,9 @@
    "size": "4 kg",
    "category": "meat & fish",
    "price": 189.99,
-   "was_price": 249.99,
+   "was_price": null,
    "loyalty_price": null,
-   "promo_text": "Save R60",
+   "promo_text": "Save R 60.00",
    "multi_buy": null,
    "valid_until": "2026-12-27"
   },
@@ -924,11 +924,11 @@
    "store": "spar",
    "name": "Eet-Sum-Mor",
    "size": "200 g",
-   "category": "pantry",
+   "category": "other",
    "price": 28.99,
-   "was_price": 36.99,
+   "was_price": null,
    "loyalty_price": null,
-   "promo_text": "Save R8",
+   "promo_text": "Save R 8.00",
    "multi_buy": null,
    "valid_until": "2026-12-27"
   },
@@ -938,9 +938,9 @@
    "size": "2 kg",
    "category": "household",
    "price": 56.99,
-   "was_price": 69.99,
+   "was_price": null,
    "loyalty_price": null,
-   "promo_text": "Save R13",
+   "promo_text": "Save R 13.00",
    "multi_buy": null,
    "valid_until": "2026-12-27"
   },
@@ -950,9 +950,9 @@
    "size": null,
    "category": "drinks",
    "price": 46.99,
-   "was_price": 66.99,
+   "was_price": null,
    "loyalty_price": null,
-   "promo_text": "Save R20",
+   "promo_text": "Save R 20.00",
    "multi_buy": null,
    "valid_until": "2026-12-27"
   },
@@ -964,7 +964,7 @@
    "price": 60.0,
    "was_price": null,
    "loyalty_price": null,
-   "promo_text": "Buy Any 2 for R120.00, Save R40",
+   "promo_text": "Buy Any 2 for R 120.00",
    "multi_buy": {
     "qty": 2,
     "total": 120
@@ -977,9 +977,9 @@
    "size": "1 kg",
    "category": "pantry",
    "price": 48.0,
-   "was_price": 74.0,
+   "was_price": null,
    "loyalty_price": null,
-   "promo_text": "Save R26",
+   "promo_text": "Save R 26.00",
    "multi_buy": null,
    "valid_until": "2026-12-27"
   },
@@ -989,9 +989,9 @@
    "size": "120 g",
    "category": "snacks & sweets",
    "price": 40.0,
-   "was_price": 50.0,
+   "was_price": null,
    "loyalty_price": null,
-   "promo_text": "Save R10",
+   "promo_text": "Save R 10.00",
    "multi_buy": null,
    "valid_until": "2026-12-27"
   }

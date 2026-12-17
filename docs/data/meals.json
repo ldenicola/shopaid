@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-14T20:08+02:00",
+ "updated": "2026-12-17T11:03+02:00",
  "meals": [
   {
-   "title": "Braai Boerewors with Pap and Tomato Smoor",
-   "why": "Boerewors is R10/kg cheaper with a Checkers loyalty card (R89.99), and 10kg of maize meal makes pap very cheap for the week.",
-   "time_minutes": 40,
+   "title": "Boerewors Braai with Pap and Tomato Smoor",
+   "why": "Checkers has traditional boerewors on special (R89.99/kg with a Smart Shopper card), and the 10kg maize meal makes pap a very cheap side.",
+   "time_minutes": 45,
    "uses": [
     {
      "item": "Boerewors Traditional",
@@ -20,26 +20,31 @@
      "item": "PnP Slicing Tomatoes",
      "store": "pnp",
      "price": 14.99
+    },
+    {
+     "item": "Robertsons Paprika Spice Refill",
+     "store": "pnp",
+     "price": 12.5
     }
    ],
    "also_need": [
-    "onion",
-    "oil",
+    "onions",
+    "cooking oil",
     "salt",
-    "sugar pinch",
-    "chilli (optional)"
+    "chilli or curry powder (optional)"
    ],
    "method": [
-    "Light the fire and braai the boerewors in a coil over medium coals for 20-25 minutes, turning once.",
-    "Bring salted water to the boil, stir in maize meal, cover and steam on low for 20 minutes to make stiff pap.",
-    "Fry sliced onion in oil until soft, then add chopped tomatoes, a pinch of sugar and salt.",
-    "Simmer the smoor for 10 minutes until saucy, and serve with the wors and pap."
+    "Light the fire and let the coals burn down to medium heat.",
+    "Boil 2 cups of salted water, stir in about 2 cups of maize meal, cover and steam on low for 25 minutes, stirring now and then, until crumbly.",
+    "Fry sliced onions in oil until soft, then add chopped tomatoes, a pinch of paprika and salt. Simmer for 10-15 minutes into a thick smoor.",
+    "Braai the boerewors over medium coals for about 15-20 minutes, turning once, until cooked through.",
+    "Serve the wors with pap and tomato smoor."
    ]
   },
   {
-   "title": "Roast Butternut Soup with Gouda Toasties",
-   "why": "Butternut is only R14.99/kg and makes a filling vegetarian meal when paired with cheap toasties.",
-   "time_minutes": 45,
+   "title": "Butternut Mac and Cheese Bake",
+   "why": "Butternut is only R14.99/kg this week, and it stretches the gouda and macaroni into a filling vegetarian dinner.",
+   "time_minutes": 50,
    "uses": [
     {
      "item": "Butternut",
@@ -47,14 +52,9 @@
      "price": 14.99
     },
     {
-     "item": "Knorr Aromat Original All Purpose Seasoning Spice Trio Refill",
+     "item": "No Name Macaroni Pasta",
      "store": "pnp",
-     "price": 22.0
-    },
-    {
-     "item": "Clover Full Cream Fresh Milk",
-     "store": "checkers",
-     "price": 32.99
+     "price": 12.99
     },
     {
      "item": "Parmalat Sliced Processed Gouda Cheese",
@@ -62,9 +62,9 @@
      "price": 69.99
     },
     {
-     "item": "Sasko Premium Sliced Brown Bread",
-     "store": "pnp",
-     "price": 14.99
+     "item": "Clover Full Cream Fresh Milk",
+     "store": "checkers",
+     "price": 32.99
     },
     {
      "item": "Rama 70% Fat Spread Original",
@@ -73,23 +73,23 @@
     }
    ],
    "also_need": [
+    "cake flour",
     "onion",
     "garlic",
-    "vegetable stock or water",
-    "oil",
-    "black pepper"
+    "salt and pepper",
+    "nutmeg (optional)"
    ],
    "method": [
-    "Peel and cube the butternut, then roast it at 200°C with oil for 25 minutes.",
-    "Soften chopped onion and garlic in a pot, add the roasted butternut and 750ml water or stock, and simmer for 10 minutes.",
-    "Blend until smooth, stir in a splash of milk, and season with Aromat and pepper.",
-    "Spread Rama on the bread, fill with gouda and toast in a pan until golden.",
-    "Serve the soup hot with the toasties for dipping."
+    "Cube the butternut and boil or steam it for about 15 minutes until soft. Cook the macaroni separately and drain.",
+    "Melt a few tablespoons of Rama, stir in 2 tbsp flour, then slowly whisk in about 2 cups of milk to make a white sauce.",
+    "Blend or mash half the butternut into the sauce and tear in most of the gouda slices until melted. Season well.",
+    "Mix in the macaroni and the remaining butternut cubes, then pour into an oven dish.",
+    "Top with the remaining cheese and bake at 190°C for 20 minutes until golden."
    ]
   },
   {
-   "title": "Crumbed Chicken Burgers with Skinny Fries and Slaw-Style Tomato Salad",
-   "why": "The burgers, fries and mayo are all on special, so this is a 25-minute dinner that costs little and needs almost no prep.",
+   "title": "Crumbed Chicken Burgers with Skinny Fries and Tomato Salad",
+   "why": "Two PnP freezer specials, the chicken burgers and the skinny fries, make this a fast, cheap dinner, and the slicing tomatoes add some freshness.",
    "time_minutes": 25,
    "uses": [
     {
@@ -119,22 +119,23 @@
     }
    ],
    "also_need": [
-    "burger rolls or bread",
+    "burger buns",
     "lettuce",
-    "salt"
+    "salt",
+    "vinegar or lemon juice"
    ],
    "method": [
-    "Heat the oven to 220°C and spread the fries on a tray. Bake for 18-20 minutes, turning once.",
-    "Add the chicken burgers to a second tray for the last 15 minutes, or cook as per pack.",
-    "Slice the tomatoes and season with salt.",
-    "Toast the rolls, spread with mayo, and layer with lettuce, tomato and a chicken patty.",
-    "Serve with the fries and All Gold tomato sauce."
+    "Heat the oven to 220°C and spread the skinny fries on a tray. Bake for about 15-20 minutes, turning once.",
+    "Add the chicken burgers to a second tray for the last 15 minutes, or cook as per the packet.",
+    "Slice the tomatoes and toss with salt and a splash of vinegar or lemon juice.",
+    "Toast the buns, spread with mayo, and stack with lettuce, tomato and chicken.",
+    "Serve with the fries and tomato sauce."
    ]
   },
   {
-   "title": "Slow-Oven Chicken and Butternut Stew",
-   "why": "A 4kg tray of mixed chicken portions gives several family meals, and the stew mix, tinned tomatoes and butternut are all discounted too.",
-   "time_minutes": 90,
+   "title": "Paprika Chicken and Butternut Traybake",
+   "why": "Spar's 4kg bag of mixed chicken portions works out cheap per meal (portion and freeze the rest), and in-season butternut roasts alongside it on one tray.",
+   "time_minutes": 80,
    "uses": [
     {
      "item": "IQF Chicken Mixed Portions",
@@ -142,86 +143,39 @@
      "price": 189.99
     },
     {
-     "item": "Knorr Tasty Chicken With Robertsons Chicken Spice 2 in 1 Stew Mix",
-     "store": "pnp",
-     "price": 7.99
-    },
-    {
-     "item": "Canned Chopped Tomatoes",
-     "store": "checkers",
-     "price": 14.99
-    },
-    {
      "item": "Butternut",
      "store": "checkers",
      "price": 14.99
-    },
-    {
-     "item": "PnP Live Well Maize Meal",
-     "store": "pnp",
-     "price": 84.99
-    }
-   ],
-   "also_need": [
-    "onion",
-    "garlic",
-    "oil",
-    "water",
-    "salt and pepper"
-   ],
-   "method": [
-    "Thaw about 6-8 chicken pieces, then brown them in oil in an ovenproof pot and set aside.",
-    "Fry chopped onion and garlic in the same pot, then stir in the tinned tomatoes, stew mix and 300ml water.",
-    "Return the chicken to the pot, add cubed butternut and cover.",
-    "Cook at 160°C for 60-75 minutes until the chicken is tender and the sauce is thick.",
-    "Serve over soft pap made from the maize meal."
-   ]
-  },
-  {
-   "title": "Glazed Oven Gammon with Roasted Butternut",
-   "why": "Boneless gammon at R89.99 is a cheap centrepiece that also gives you cold cuts for lunchboxes.",
-   "time_minutes": 120,
-   "uses": [
-    {
-     "item": "Boneless Mini/Med Gammon",
-     "store": "spar",
-     "price": 89.99
-    },
-    {
-     "item": "Butternut",
-     "store": "checkers",
-     "price": 14.99
-    },
-    {
-     "item": "No Name White Sugar",
-     "store": "pnp",
-     "price": 59.99
     },
     {
      "item": "Robertsons Paprika Spice Refill",
      "store": "pnp",
      "price": 12.5
+    },
+    {
+     "item": "Knorr Aromat Original All Purpose Seasoning Spice Trio Refill",
+     "store": "pnp",
+     "price": 22.0
     }
    ],
    "also_need": [
-    "mustard",
-    "cloves (optional)",
-    "oil",
-    "salt",
-    "green veg or salad"
+    "cooking oil",
+    "garlic",
+    "onions",
+    "salt and pepper"
    ],
    "method": [
-    "Simmer the gammon in a pot of water for about 45 minutes, then drain.",
-    "Mix 3 tbsp sugar with 1 tbsp mustard and a little paprika to make a glaze.",
-    "Score the gammon, rub on the glaze and bake at 180°C for 30-40 minutes, basting once.",
-    "Toss cubed butternut in oil, salt and paprika and roast alongside for 35 minutes.",
-    "Rest the gammon for 10 minutes, slice it, and serve with the butternut and a green salad."
+    "Thaw about 6-8 chicken pieces and heat the oven to 200°C.",
+    "Toss the chicken with oil, paprika, Aromat and crushed garlic. Cube the butternut and slice the onions.",
+    "Spread everything on a large roasting tray, with the chicken skin-side up.",
+    "Roast for 55-65 minutes, turning the veg once, until the chicken is golden and cooked through.",
+    "Serve with the pan juices spooned over."
    ]
   },
   {
-   "title": "Beef Mince Bolognese Macaroni",
-   "why": "Lean mince is R99.99/kg with a Checkers loyalty card, and the tinned tomatoes and macaroni are cheap, so one pan feeds the family.",
-   "time_minutes": 35,
+   "title": "Butternut-Topped Cottage Pie",
+   "why": "Lean beef mince is R99.99/kg with a Checkers card, and canned tomatoes plus a cheap butternut mash top keep this family-size pie economical.",
+   "time_minutes": 70,
    "uses": [
     {
      "item": "Lean Beef Mince",
@@ -234,34 +188,78 @@
      "price": 14.99
     },
     {
-     "item": "No Name Macaroni Pasta",
-     "store": "pnp",
-     "price": 12.99
+     "item": "Butternut",
+     "store": "checkers",
+     "price": 14.99
     },
     {
-     "item": "Robertsons Paprika Spice Refill",
+     "item": "Rama 70% Fat Spread Original",
      "store": "pnp",
-     "price": 12.5
+     "price": 27.99
+    },
+    {
+     "item": "Knorr Aromat Original All Purpose Seasoning Spice Trio Refill",
+     "store": "pnp",
+     "price": 22.0
+    }
+   ],
+   "also_need": [
+    "onion",
+    "carrots",
+    "garlic",
+    "frozen peas (optional)",
+    "salt and pepper"
+   ],
+   "method": [
+    "Peel and cube the butternut, boil until soft, then mash with Rama and a little salt.",
+    "Brown the mince with chopped onion, garlic and grated carrot.",
+    "Add the chopped tomatoes and Aromat, then simmer for 15-20 minutes until thick. Stir in peas if using.",
+    "Spoon the mince into an oven dish and cover with the butternut mash.",
+    "Bake at 190°C for 25 minutes until the top is lightly browned."
+   ]
+  },
+  {
+   "title": "Bacon, Cheese and Tomato Frittata with Toast",
+   "why": "A big tray of Nulaid eggs and a small pack of bacon feed everyone for a low price, and gouda and fresh tomatoes help it go further.",
+   "time_minutes": 25,
+   "uses": [
+    {
+     "item": "Nulaid Large Eggs",
+     "store": "checkers",
+     "price": 64.99
+    },
+    {
+     "item": "Eskort Rindless Back Bacon",
+     "store": "pnp",
+     "price": 39.99
     },
     {
      "item": "Parmalat Sliced Processed Gouda Cheese",
      "store": "pnp",
      "price": 69.99
+    },
+    {
+     "item": "PnP Slicing Tomatoes",
+     "store": "pnp",
+     "price": 14.99
+    },
+    {
+     "item": "Sasko Premium Sliced Brown Bread",
+     "store": "pnp",
+     "price": 14.99
     }
    ],
    "also_need": [
     "onion",
-    "garlic",
-    "oil",
-    "mixed herbs",
+    "cooking oil",
     "salt and pepper"
    ],
    "method": [
-    "Brown the mince in a hot pan with oil, breaking it up, and then add chopped onion and garlic.",
-    "Stir in the tinned tomatoes, paprika, herbs, salt and pepper, then simmer for 20 minutes.",
-    "Boil the macaroni in salted water for 10 minutes and drain.",
-    "Mix the pasta into the sauce and top with torn gouda slices.",
-    "Cover for 2 minutes until the cheese melts, then serve."
+    "Chop the bacon and fry in an ovenproof pan with sliced onion until crisp.",
+    "Beat 8-10 eggs with salt and pepper and pour over the bacon.",
+    "Top with sliced tomato and torn gouda slices.",
+    "Cook on low for 5 minutes, then finish under a hot grill for 5-8 minutes until set and golden.",
+    "Cut into wedges and serve with buttered brown toast."
    ]
   }
  ]
